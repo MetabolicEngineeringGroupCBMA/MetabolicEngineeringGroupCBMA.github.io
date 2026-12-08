@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # SOC
 
 SOC can be made by adding small amounts of concentrated magnesium chloride and glucose solutions to SOB.

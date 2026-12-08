@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 - [[2x PCR mastermix]]
 - [[Agar]] 40 g/L (2x)
 - 40% w/v [[glucose]] stock solution for media

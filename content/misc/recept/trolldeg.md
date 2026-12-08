@@ -2,6 +2,9 @@
 publish: true
 ---
 
+
+
+
 Trolldeg
 Här är ett par receptet på helt vanlig trolldeg att använda som leklera eller att göra figurer som sedan kan torkas.
 Alt 1
@@ -28,6 +31,7 @@ Till trolldegen har man för det mesta allt som behövs i skafferiet, medan play
 
 Trolldeg
 
+
 Ingredienser till [[trolldeg]]
 3 delar vetemjöl
 1 del salt
@@ -50,7 +54,6 @@ degbebisModellering och dekoration
 Både barn och vuxna kan trolla fram vackra figurer; ljusstakar, dörrskyltar, placeringskort, kylskåpsmagneter, prydnadsfigurer – endast fantasin sätter stopp.
 
 För modellering finns det mesta man behöver i kökslådorna, t.ex.:
-
 - kavel
 - bordskniv
 - kakformar
@@ -58,7 +61,6 @@ För modellering finns det mesta man behöver i kökslådorna, t.ex.:
 - vitlökspress
 
 Som dekorationer passar både naturmaterial och småpärlor, t.ex.:
-
 - torkade blommor och blad
 - små stenar
 - små snäckor

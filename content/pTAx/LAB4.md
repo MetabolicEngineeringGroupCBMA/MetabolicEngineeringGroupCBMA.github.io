@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### Yeast transformation
 
 ![[pTAx/EGB24-20240304090601962.jpeg]]
@@ -9,7 +10,6 @@ publish: true
 [[material#LAB4]]
 
 Summary:
-
 - Wash competent yeast cells
 - Preparation of DNA mixture
 - Yeast transformation
@@ -28,7 +28,6 @@ Summary:
 9. Add 800 µL **ultra pure water**.
 10. Resuspend cells by pipetting slowly with a P1000 pipette (slowly!).
 11. Put the tube on ice.
-
 #### Preparation of DNA mixture (One per class)
 
 We need two mixtures, one complete that we call "➕" and one that lacks the pBR fragment that we call "🔺" (delta)", see Table #5.
@@ -68,13 +67,13 @@ Each student should make one transformation. This protocol is described in detai
 8. Put the tubes in a floating tube rack at 42°C.
 9. Incubate for **40 min**.
 10. Mark a Petri dish with the [[SD|appropriate solid medium]] with your group number and name. Write on the back side of th eplate, not on the lid.
-11. Add about 1/2 mL glass spheres (~10-15 spheres) to the Petri dish.
+11. Add about 1/2 mL glass spheres (\~10-15 spheres) to the Petri dish.
 12. Time for ☕ break.
 13. Remove tube from water bath after 40 min and **put tube on ice for at least 2 min**.
 14. Spin tube for 20s at highest speed.
 15. Remove supernatant with a P200 pipette. Leave the cell pellet at the bottom of the tube.
 16. Add 300 µL YPD medium and resuspend with the pipette by **slowly** pipetting up and down. Be careful as the cells are sensitive
 17. Transfer 100 µL of the cell suspension to your Petri dish.
-18. Spread the cells by shaking the glass spheres (The [samba](https://www.youtube.com/watch?v=ArWRREJl1Rw\&t=39s) method).
+18. Spread the cells by shaking the glass spheres (The [samba](https://www.youtube.com/watch?v=ArWRREJl1Rw&t=39s) method).
 19. Give the rest of the cell suspension to the instructor
 20. Incubate the plates upside down for 2-4 days at 30°C.

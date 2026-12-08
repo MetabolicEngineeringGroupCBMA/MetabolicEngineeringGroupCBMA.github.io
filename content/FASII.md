@@ -2,6 +2,9 @@
 publish: true
 ---
 
+
+
+
 | #      | fabH     | fabD     | fabG     | acpP           | ----     | fabB     | ----     | fabZ     | fabI     | tesA      | ----     | acpS     | ----     |
 | ------ | -------- | -------- | -------- | -------------- | -------- | -------- | -------- | -------- | -------- | --------- | -------- | -------- | -------- |
 | 1      | fabH     | fabD     | fabG     | acpP           | fabF     | fabB     | fabA     | fabZ     | fabI     | tesA      |          | acpS     | acpH     |
@@ -29,6 +32,9 @@ publish: true
 | 23     | KASIII   | AtfabD   | AtfabG   | acp1           | KASII    | KASI     | fabA     | fabZ     | Mod1     | FatB      |          | acpS     | acpH     |
 | 24     | KASIII   | AtfabD   | AtfabG   | acp1           | KASII    | KASI     | fabA     | fabZ     | Mod1     | FatA1     | FatB     | acpH     | acpS     |
 
+
+
+
 KASIII
 AtfabD
 AtfabG
@@ -38,7 +44,14 @@ KASI
 FabZ1
 FabZ2
 
+
 <https://docs.google.com/spreadsheets/d/1eqhkhCqclrUXF75M1uVdcez7PdsAuJ64UBSVO6MXB1Q/edit#gid=1901694203&range=I1801>
+
+
+
+
+
+
 
 pYPK0
 PDC1
@@ -98,56 +111,64 @@ RPL16B
 EcacpS
 TMA19
 
+
+
 Patwhay #12
 
-```
-  pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+
+	  pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
 
 
-		PDC1 EcfabH TEF1
-					TEF1 EcfabD FBA1
-					            FBA1 EcfabG RPL22A
-					                        RPL22A EcacpP TDH3
-					                                      TDH3 EcfabF UTR2
-					                                                  UTR2 EcfabB TPI1
-					                                                              TPI1 EcfabA PMP3
-					                                                                          PMP3 EcfabZ ENO2
-					                                                                                      ENO2 Athmod1 RPL5
-					                                                                                                   RPL5 AthfatA1 RPL16A
-					                                                                                                                 RPL16A AthfatB RPL17A
-					                                                                                                                                RPL17A EcacpH RPL16B
-					                                                                                                                                              RPL16B EcacpS TMA19
-```
+			PDC1 EcfabH TEF1
+						TEF1 EcfabD FBA1
+						            FBA1 EcfabG RPL22A
+						                        RPL22A EcacpP TDH3
+						                                      TDH3 EcfabF UTR2
+						                                                  UTR2 EcfabB TPI1
+						                                                              TPI1 EcfabA PMP3
+						                                                                          PMP3 EcfabZ ENO2
+						                                                                                      ENO2 Athmod1 RPL5
+						                                                                                                   RPL5 AthfatA1 RPL16A
+						                                                                                                                 RPL16A AthfatB RPL17A
+						                                                                                                                                RPL17A EcacpH RPL16B
+						                                                                                                                                              RPL16B EcacpS TMA19
 
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_EctesA\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_EctesB\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_EctesA\_RPL16A\_EctesB\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_EctesA\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_EctesB\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_EctesA\_RPL16A\_EctesB\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_AthfatA1\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_AthfatB\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_AthfatA1\_RPL16A\_AthfatB\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatB\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_AthfatB\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_AthkasIII\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_AthfatA1\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_AthkasIII\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_AthfatB\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_AthkasIII\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_EcfabI\_RPL5\_AthfatA1\_RPL16A\_AthfatB\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_AthkasIII\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_AthkasIII\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatB\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_AthkasIII\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_AthfatB\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_AthkasIII\_TEF1\_AthfabD\_FBA1\_AthfabG\_RPL22A\_EcAthacp1\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_Athfabz1\_PMP3\_Athfabz2\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_AthkasIII\_TEF1\_AthfabD\_FBA1\_AthfabG\_RPL22A\_EcAthacp1\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_Athfabz1\_PMP3\_Athfabz2\_ENO2\_Athmod1\_RPL5\_AthfatB\_RPL16A\_EcacpS\_RPL17A\_EcacpH\_RPL16B
-pYPK0\_PDC1\_AthkasIII\_TEF1\_AthfabD\_FBA1\_AthfabG\_RPL22A\_EcAthacp1\_TDH3\_AthkasII\_UTR2\_AthkasI\_TPI1\_Athfabz1\_PMP3\_Athfabz2\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_AthfatB\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_AthfatA2\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_AthfatB\_RPL17A\_AthfatA2\_RPL16B\_EcacpS\_TMA19\_EcacpH\_TSA1
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_Lbrethio\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatB\_RPL16A\_Lbrethio\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_AthfatA1\_RPL16A\_Lbrethio\_RPL17A\_AthfatA2\_RPL16B\_EcacpS\_TMA19\_EcacpH\_TSA1
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_Lbrethio\_RPL16A\_AthfatB\_RPL17A\_AthfatA2\_RPL16B\_EcacpS\_TMA19\_EcacpH\_TSA1
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_EctesA\_RPL16A\_Lbrethio\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
-pYPK0\_PDC1\_EcfabH\_TEF1\_EcfabD\_FBA1\_EcfabG\_RPL22A\_EcacpP\_TDH3\_EcfabF\_UTR2\_EcfabB\_TPI1\_EcfabA\_PMP3\_EcfabZ\_ENO2\_Athmod1\_RPL5\_EctesB\_RPL16A\_Lbrethio\_RPL17A\_EcacpH\_RPL16B\_EcacpS\_TMA19
+
+
+
+
+
+
+
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_EctesA_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_EctesB_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_EctesA_RPL16A_EctesB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_EctesA_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_EctesB_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_EctesA_RPL16A_EctesB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_AthfatA1_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_AthfatB_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatB_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_AthkasIII_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_AthkasII_UTR2_AthkasI_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_AthfatA1_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_AthkasIII_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_AthkasII_UTR2_AthkasI_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_AthfatB_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_AthkasIII_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_AthkasII_UTR2_AthkasI_TPI1_EcfabA_PMP3_EcfabZ_ENO2_EcfabI_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_AthkasIII_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_AthkasII_UTR2_AthkasI_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_AthkasIII_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_AthkasII_UTR2_AthkasI_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatB_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_AthkasIII_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_AthkasII_UTR2_AthkasI_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_AthkasIII_TEF1_AthfabD_FBA1_AthfabG_RPL22A_EcAthacp1_TDH3_AthkasII_UTR2_AthkasI_TPI1_Athfabz1_PMP3_Athfabz2_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_AthkasIII_TEF1_AthfabD_FBA1_AthfabG_RPL22A_EcAthacp1_TDH3_AthkasII_UTR2_AthkasI_TPI1_Athfabz1_PMP3_Athfabz2_ENO2_Athmod1_RPL5_AthfatB_RPL16A_EcacpS_RPL17A_EcacpH_RPL16B
+pYPK0_PDC1_AthkasIII_TEF1_AthfabD_FBA1_AthfabG_RPL22A_EcAthacp1_TDH3_AthkasII_UTR2_AthkasI_TPI1_Athfabz1_PMP3_Athfabz2_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_AthfatA2_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_AthfatB_RPL17A_AthfatA2_RPL16B_EcacpS_TMA19_EcacpH_TSA1
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_Lbrethio_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatB_RPL16A_Lbrethio_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_AthfatA1_RPL16A_Lbrethio_RPL17A_AthfatA2_RPL16B_EcacpS_TMA19_EcacpH_TSA1
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_Lbrethio_RPL16A_AthfatB_RPL17A_AthfatA2_RPL16B_EcacpS_TMA19_EcacpH_TSA1
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_EctesA_RPL16A_Lbrethio_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
+pYPK0_PDC1_EcfabH_TEF1_EcfabD_FBA1_EcfabG_RPL22A_EcacpP_TDH3_EcfabF_UTR2_EcfabB_TPI1_EcfabA_PMP3_EcfabZ_ENO2_Athmod1_RPL5_EctesB_RPL16A_Lbrethio_RPL17A_EcacpH_RPL16B_EcacpS_TMA19
 
 [[fatty acid synthase]] system II
 Type II is found in plants, archaeabacterial and eubacterial, and is characterized by
@@ -163,15 +184,15 @@ Blocking any of the four steps can shut down fatty acid biosynthesis and potenti
 
 |                                                       |                                                                 |                                                                        |                                                                                              |
 | ----------------------------------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| [[EcfabD]]                                              | MCT1/YOR221C                                                    | \[acyl-carrier-protein] S-malonyltransferase                            |                                                                                              |
+| [[EcfabD]]                                              | MCT1/YOR221C                                                    | [acyl-carrier-protein] S-malonyltransferase                            |                                                                                              |
 | [[EcfabH]]                                              | CEM1/YER061C                                                    | KASIII                                                                 | key enzyme in the **initiation** of fatty acids biosynthesis                                 |
 | [[EcfabF]]                                              | CEM1/YER061C                                                    | KASII                                                                  | is the only enzyme that can catalyze the conversion of [[palmitoleate]] to [[cis-vaccenate]] |
 | [[EcfabB]]                                              | required for the elongation of short-chain unsaturated acyl-ACP |                                                                        |                                                                                              |
 | [[EcfabG]]                                              | OAR1/YKL055C                                                    | 3-oxoacyl-acyl carrier protein reductase β-keto-acyl [[ACP]] reductase |                                                                                              |
-| [[EcfabZ]] \[fabA]]                                      | HTD2/YHR067W                                                    | β-hydroxyacyl-acyl carrier protein β-hydroxy-acyl [[ACP]] dehydratase  |                                                                                              |
+| [[EcfabZ]] [fabA]]                                      | HTD2/YHR067W                                                    | β-hydroxyacyl-acyl carrier protein β-hydroxy-acyl [[ACP]] dehydratase  |                                                                                              |
 | [[fabI]] [[fabK]] [[FabL]] [[FabK]] [[FabV]] [[InhA]] | ETR1/YBR026C                                                    | enoyl-acyl carrier protein reductase                                   |                                                                                              |
 
-| Activity                      | [Jung 2015](https://link.springer.com/article/10.1007/s12257-014-0484-8) | [Fernandes-Moya 2015](https://onlinelibrary.wiley.com/doi/10.1002/bit.25679) | pYPK0\_FASII        | pTA1\_FASII | pTA1\_FASIIb |
+| Activity                      | [Jung 2015](https://link.springer.com/article/10.1007/s12257-014-0484-8) | [Fernandes-Moya 2015](https://onlinelibrary.wiley.com/doi/10.1002/bit.25679) | pYPK0_FASII        | pTA1_FASII | pTA1_FASIIb |
 | ----------------------------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------- | ------------------ | ---------- | ----------- |
 | 3-ketoacyl-ACP synthase (III) | ☐                                                                        | EcfabH                                                                       | ⇠                  | ⇠          | ⇠           |
 | Malonyl-CoA-ACP transacylase  | ☐                                                                        | EcfabD                                                                       | ⇠                  | ⇠          | ⇠           |
@@ -182,7 +203,7 @@ Blocking any of the four steps can shut down fatty acid biosynthesis and potenti
 | 3-Hydroxyacyl-ACP dehydrase   | SpfabZ                                                                   | EcfabZ                                                                       | EcfabZ + EcfabA    | ⇠          | ⇠           |
 | Enoyl-ACP reductase           | SpfabK                                                                   | EcfabI                                                                       | AthMOD1            | ⇠          | ⇠           |
 | holo ACP synthase             | ☐                                                                        | EcacpS                                                                       | ⇠                  | ⇠          | ⇠           |
-| acyl-CoA thioesterase         | EC3.1.2.14(Sp)                                                           | EctesA | RcFatB | TEII                                                     | AthfatA1 + AthfatB | ⇠          | ⇠           |
+| acyl-CoA thioesterase         | EC3.1.2.14(Sp)                                                           | EctesA \| RcFatB \| TEII                                                     | AthfatA1 + AthfatB | ⇠          | ⇠           |
 | ACP phosphodiesterase         | ☐                                                                        | ☐                                                                            | EtacpH             | ⇠          | ☐           |
 | Complements FAS1              | nd                                                                       | nd                                                                           | nd                 | nd         | yes         |
 | Complements FAS2              | nd                                                                       | yes                                                                          | no                 | no         | yes         |

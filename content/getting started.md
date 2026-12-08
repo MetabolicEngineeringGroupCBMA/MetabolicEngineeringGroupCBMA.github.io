@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ![[The_School_of_Athens__by_Raffaello_Sanzio_da_Urbino.jpg]]
 
 This is a collection of instructions for students starting work in our group, **mec** which is short for **M**etabolic **E**ngineering **C**BMA.
@@ -43,11 +44,9 @@ Doing good science is hard. This is true for ==everyone==. Your supervisor might
 This is an important time to start building your own scientific self-confidence.
 
 There is no shame in experiments not producing expected results, if they are well done. It's important to present the results of your experiment honestly, even if they are negative or inconclusive. This honesty is what earns you respect as an ethical researcher within the community.
-
 ### English
 
 **English** is the language of science. Depending on your background you may need to improve your English. [[on writing|Writing]] good English is different from writing good Portuguese. Please take steps to improve reading, writing and understanding if you feel that you need to improve these skills. I have collected some free resources for learning English [[English|here]].
-
 ### Misc
 
 [10 Things Every Molecular Biologist Should Know](https://resources.bitesizebio.com/resource-page/10-things-every-molecular-biologist-should-know)

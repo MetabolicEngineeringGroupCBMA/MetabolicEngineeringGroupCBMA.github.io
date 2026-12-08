@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Magnesium sulfate is used in PCR and as a growth medium component for some formulations.
 
 Magnesium sulfate comes in several common forms:

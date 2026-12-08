@@ -2,22 +2,18 @@
 publish: true
 ---
 
+
 ## Plasmid sequence resources
 
 - [Our public plasmid sequences](https://github.com/MetabolicEngineeringGroupCBMA/public-sequences) The **mec collection of plasmid sequence files**, including general yeast vectors and Yeast Pathway Kit plasmids.
 
 - [Addgene](https://www.addgene.org/browse/) Plasmid repository for finding and requesting research plasmids. Browse collections or search by sequence.
-
 - [European Plasmid Repository](https://www.plasmids.eu/) European service for depositing and requesting research plasmids, with support for distribution and Material Transfer Agreements (MTAs).
-
 - [SnapGene plasmid files](https://www.snapgene.com/plasmids) A collection of annotated plasmid maps and downloadable sequence files for common cloning and expression vectors, including yeast plasmids.
 
-- [EUROSCARF](https://www.euroscarf.de/index.php?name=Contact) Yeast strain and plasmid collection, relevant for _Saccharomyces cerevisiae_ research.
-
+- [EUROSCARF](https://www.euroscarf.de/index.php?name=Contact) Yeast strain and plasmid collection, relevant for *Saccharomyces cerevisiae* research.
 - [NBRP Yeast](https://yeast.nig.ac.jp/yeast/top.jsf) Japanese repository of budding- and fission-yeast resources, with plasmid catalogues and maps or sequences where available.
-
 - [DNASU](https://dnasu.org/DNASU/SearchOptions.do) Plasmid repository searchable by gene, clone identifier, or sequence; records include insert sequences and maps where available.
-
 - [NovoPro vector database](https://www.novoprolabs.com/vector/) Collection of plasmid maps and reference sequences compiled from publications and public databases; experimental sequence verification varies.
 
 ## Searching for plasmids in GenBank

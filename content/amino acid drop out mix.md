@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # Protocol for making amino acid drop out mixtures for yeast media
 
 This [Spreadsheet](https://docs.google.com/spreadsheets/d/1bwC3nxVWoY9LcWObte288kZH9SmRv-DOfGRZ6_5WUQY/edit?usp=sharing) has a detailed recipe.

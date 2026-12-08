@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### Plasmid miniprep with commercial kit & restriction digestion
 
 ![[pTAx/EGB25_001-2.png|188x100]]
@@ -9,7 +10,6 @@ publish: true
 [[material#LAB10]]
 
 Summary:
-
 - cut DNA with restriction enzymes, one enzyme per group.
 - Plasmid miniprep using a commercial kit for DNA sequencing.
 - Run agarose gel#5 on plasmid DNA and digested plasmid DNA
@@ -31,7 +31,8 @@ Enzyme mix = 5 µL Enzyme + 5 µL buffer x10
 
 #### Miniprep, one per group
 
-Preparation of  plasmids  using a commercial alkaline lysis mini prep kit. The teacher has prepared _E. coli_ cultures in liquid medium beforehand. Cultures with each plasmid were grown in or on [[LB]] with [[antibiotics]] for selection of the plasmids. We will use the  [[MB010_NZYMiniprep.pdf|NZYMiniprep]].
+Preparation of  plasmids  using a commercial alkaline lysis mini prep kit. The teacher has prepared *E. coli* cultures in liquid medium beforehand. Cultures with each plasmid were grown in or on [[LB]] with [[antibiotics]] for selection of the plasmids. We will use the  [[MB010_NZYMiniprep.pdf|NZYMiniprep]].
+
 
 ![[pTAx/EGB25_002.png|580x1087]]
 
@@ -48,7 +49,11 @@ Preparation of  plasmids  using a commercial alkaline lysis mini prep kit. The t
 - The electrophoresis last around 15 - 20 min.
 - When the gel run is completed, the teacher with take a picture using a [[GenoSmart|transilluminator]].
 
+
+
+
 ![[pTAx/EGB25_001-3.png]]
+
 
 | 📌  | Sample                | 📝     | µL  |  😶 |     |
 | --- | --------------------- | ------ | --- | --: | --: |
@@ -79,12 +84,12 @@ Gel: [[NZYMiniprep]],  elution 50 µL warm AE buffer.
 
 ![](GeneRuler_1_kb_DNA_Ladder.png)
 
-## Theoretical plasmid assembled by students on LAB5
 
+## Theoretical plasmid assembled by students on LAB5
 ![[pTAx/LAB10-1.png]]
 
-## Annotated nanopore whole plasmid sequencing result
 
+## Annotated nanopore whole plasmid sequencing result
 ![[sequencing results/11109766896_25KB_WPS00092715_0/pTA7beta/pTA7beta.Plasmid_map.png]]
 
 ```

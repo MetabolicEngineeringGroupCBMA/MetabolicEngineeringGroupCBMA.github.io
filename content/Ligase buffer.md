@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # Homemade 5x ligase buffer
 
 - 250 mM TrisHCl, pH 7.6 (50 mM final)
@@ -9,6 +10,7 @@ publish: true
 - 5  mM ATP (1 mM final)
 - 5  mM DTT (1 mM final)
 - 25% (w/v) PEG 8000 (5% final)
+
 
 <https://www.thermofisher.com/order/catalog/product/B69?SID=srch-srp-B69>
 
@@ -24,7 +26,6 @@ It is practical to make this buffer from 1M Tris-HCl (4x) and 500 mM MgCl2 (10x)
 into a solution twice as strong as the one above and mix with an equal volume of 50% PEG.
 The PEG 8000 can be substituted for PEG600 or PEG3350 that is used for yeast transformation.
 vortex vigorously at room temperature after thawing before use.
-
 ### background information
 
 10X Buffer Composition (pH 7.8 at 25°C) from ThermoFisher Scientific
@@ -56,6 +57,7 @@ were the following:
 vector/insert molar ratio =3 ( up to you to change it )
 4 hours at room temp (23-26C)
 Dilute 3 to 5 fold before adding DNA to competent cells.
+
 
 [link](http://www.labtimes.org/labtimes/trick/tricks/2013_07.lasso)
 [link](http://www.benchfly.com/video/61/make-your-own-rapid-ligation-kit/)

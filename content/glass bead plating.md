@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # Plating bacterial cells with glass beads
 
 Traditionally, microbial cells are plated on a petri dish using a glass rod. Look at this

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # TBE
 
 Revised 2012-02-01
@@ -23,4 +24,4 @@ Composition of 1x TBE buffer
 
 <http://en.wikipedia.org/wiki/TBE_buffer>
 
-B6768-1KG 1000g 67 euros   =>  (137.5/1000)\*67 = 9 euro/L
+B6768-1KG 1000g 67 euros   =>  (137.5/1000)*67 = 9 euro/L

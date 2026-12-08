@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # 40% glucose (20x, 400 g/L):
 
 The strongest possible stock concentration is 50% (w/v) = 500 g/L = 2.78 M. This solution easily precipitates, so we prepare 40% solutions instead.

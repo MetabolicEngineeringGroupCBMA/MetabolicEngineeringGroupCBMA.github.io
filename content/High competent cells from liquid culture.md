@@ -2,11 +2,12 @@
 publish: true
 ---
 
+
 # High competent cells from liquid culture (Flávio?)
 
 Grow yeast in 250 ml YEPD until A600 is 0.2-0.8. There are two ways to do this:
 Inoculate the YEPD with a patch of yeast in the afternoon and grow O/N at room temperature.
-Inoculate the YEPD with an overnight culture to A600 of ~0.1 and grow at 30°C for ~4hrs.
+Inoculate the YEPD with an overnight culture to A600 of \~0.1 and grow at 30°C for \~4hrs.
 Before starting:
 boil salmon sperm DNA (10µg/µl) for 5 min an put on ice.
 prepare TE/LiAc

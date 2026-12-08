@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Bloom’s Taxonomy provides a list of action verbs based on each level of understanding. This assists instructors when creating lesson and course objectives.
 
 The following is a list of measurable action verbs that can be used when you are creating your learning objectives.

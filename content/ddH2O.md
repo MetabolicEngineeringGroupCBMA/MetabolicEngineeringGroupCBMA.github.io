@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### ddH2O ( double deionized water )
 
 This is the purest water available in the Department.
@@ -13,5 +14,6 @@ We use this water for:
 - washing and buffers for competent cells
 
 For most applications deionized water [[dH2O]] is pure enough.
+
 
 998.2 g/L at 20°C

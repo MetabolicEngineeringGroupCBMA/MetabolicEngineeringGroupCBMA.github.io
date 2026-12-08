@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 The GenBank [format](https://www.ncbi.nlm.nih.gov/Sitemap/samplerecord.html) (GenBank Flat File Format) consists of an annotation section.
 and a sequence section. The start of the annotation section is marked by a
 line beginning with the word **"LOCUS"**. The start of sequence section is marked

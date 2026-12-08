@@ -2,18 +2,17 @@
 publish: true
 ---
 
+
 # 6 x DNA loading buffer (PCR compatible)
 
 ## Use
 
-Add 1/6 volume of this DNA Loading buffer to your DNA sample, for example 1 µL loading buffer to 5 µL DNA sample.
+Add 1/6 volume of this DNA Loading buffer to your DNA sample, for example 1 µL loading buffer to 5 µL DNA sample. 
 
 Often we have more concentrated DNA solutions as for example a normal DNA miniprep of a plasmid where about 2 µL DNA
 sample is enough for checking size and integrity. If you have many samples, make 2 x buffer by mixing one volume 6 x DNA loading buffer with two volumes of water. Mix well and put 2.5 µL drops of the mixture on a piece of parafilm and mix each drop with 2.5 µL of DNA sample.
-
 ## Preparation
-
-The table below contain the components of a 6x loading buffer used in the lab. It has two colors one bluish that migrates slowly and one yellow that migrates rapidly. This loading buffer should be compatible with PCR (see below). Note that the buffer should contain either Orange G _or_ Tartrazine
+The table below contain the components of a 6x loading buffer used in the lab. It has two colors one bluish that migrates slowly and one yellow that migrates rapidly. This loading buffer should be compatible with PCR (see below). Note that the buffer should contain either Orange G *or* Tartrazine
 as the yellow color. Orange G is preferred since it migrates faster.
 
 | Component                                                             | Quantity | Concentration (w/v) | Final concentration | Function     |
@@ -24,21 +23,24 @@ as the yellow color. Orange G is preferred since it migrates faster.
 | Orange G (1% w/v)                                                     | 7.2 mL   | 0.144 %             | 0.024 %             | Orange color |
 | Water                                                                 | -        | to 50 mL            |                     | -            |
 | Total                                                                 | 50 mL    |                     |                     |              |
-
+	
 Recipe for 50 mL 6x DNA loading buffer:
 
 - add 6.25 g [FICOLL 400](https://www.sigmaaldrich.com/catalog/product/sigma/f2637) powder to a new 50 mL FALCON tube.
 - add [[ddH2O]] to about 30 mL, shake to dissolve. This may take time, heating the tube in a water bath helps.
 - add Xylene Cyanol FF powder
-- add Orange G (1% w/v) _**OR**_  VAHINE yellow
+- add Orange G (1% w/v) ***OR***  VAHINE yellow  
 - add water to 50 mL
 
 The resulting solution has about the same colour as the GoTaq green flexi buffer commercialized by [Promega](https://worldwide.promega.com/products/pcr/endpoint-pcr/gotaq-reaction-buffers/?catNum=M7911).
 The gel below shows GoTaq green flexi buffer loaded on gel.
 
+
 ![[gotaq.jpg]]
 
+
 This loading buffer is be compatible with PCR, add it to 16% (v/v) of the final PCR (8 µL in a 50 µL reaction) volume. This can be added to the [[2x PCR mastermix]].
+
 
 The yellow food coloring contain Tartrazine (E102). In this case, exact concentration is not known, but could be measured using a pectrophotometer at the absorption maximum of 472 nm. The molar absorptivity of Tartrazine at 472 nm is 20,330 L mol-1 cm-1.
 
@@ -48,9 +50,7 @@ The yellow food coloring contain Tartrazine (E102). In this case, exact concentr
 
 From invitrogens website I found the following information:
 
-```
-Xylene Cyanol (0.02%), Tartrazine and Ficoll (2.5%) do not inhibit this enzyme (recombinant Taq).
-```
+    Xylene Cyanol (0.02%), Tartrazine and Ficoll (2.5%) do not inhibit this enzyme (recombinant Taq).
 
 The information was avaliable thorugh this [link](http://www.invitrogen.com/site/us/en/home/Products-and-Services/Applications/PCR/pcr-enzymes-master-mixes/taq-dna-polymerase-enzymes/taq_dna_polymerase.html).
 
@@ -60,11 +60,9 @@ This suggests that 2.5% ficoll could be added to a PCR reaction.
 
 Kramer 2001 suggests to add 0.5 - 1% Ficoll 400. Surpisingly they refer to v/v:
 
-```
-add Ficoll 400 to a final concentration of 0.5% to 1% (v/v)
-```
+    add Ficoll 400 to a final concentration of 0.5% to 1% (v/v)
 
-Kramer, M. F., & Coen, D. M. (2001). Enzymatic amplification of DNA by PCR: standard procedures and optimization. Current Protocols in Molecular Biology / Edited by Frederick M. Ausubel... \[et Al.], Chapter 15, Unit 15.1.
+Kramer, M. F., & Coen, D. M. (2001). Enzymatic amplification of DNA by PCR: standard procedures and optimization. Current Protocols in Molecular Biology / Edited by Frederick M. Ausubel... [et Al.], Chapter 15, Unit 15.1.
 
 #### Xylene Cyanol FF (Blue)
 
@@ -72,7 +70,7 @@ PCR mastermix can tolerate 0.0025% Xylene Cyanol FF in the final solution. For e
 
 [![[1X_Quick-Load_Taq_Master_Mix.png]]](M0271Datasheet-Lot0211206.pdf)
 
-The final loading buffer should have 0.0025% (w/v) dye. The loading buffer is 6x concentrated, so the loading buffer should have 0.0025 \* 6 = 0.015% (w/v). If we assume a density of 1 g/mL (the final buffer is denser), we should add (0.015/100) \* 50000 = 7.5 mg of dye to 50 mL.
+The final loading buffer should have 0.0025% (w/v) dye. The loading buffer is 6x concentrated, so the loading buffer should have 0.0025 * 6 = 0.015% (w/v). If we assume a density of 1 g/mL (the final buffer is denser), we should add (0.015/100) * 50000 = 7.5 mg of dye to 50 mL.
 
 #### Orange G
 
@@ -90,6 +88,7 @@ Commercial 2X Quick-Load Taq Master Mix has 0.024% Orange G (see above).
 
 The [[mccormick-food-coloring.jpg|McCormick food coloring]] seem equivalent to the VAHINE available in Portugal (see above). In our
 recipe the final concentration is (0.9 mL / 50 mL ) / 6 = 0.3 % (v/v).
+
 
 ### Misc
 

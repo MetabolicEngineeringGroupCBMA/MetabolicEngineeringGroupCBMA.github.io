@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 🇬🇧🇺🇸 **Swedish meatballs** are one of Sweden’s most famous and beloved dishes, often served with mashed potatoes, cream sauce, and lingonberry jam. The small, juicy meatballs are usually made from a mixture of beef and pork mince, seasoned with onion, salt, pepper, and sometimes allspice, which gives them a mild but distinctive flavor. For a Portuguese audience, they may resemble “almôndegas,” but Swedish meatballs differ through their creamy sauce and the sweet-tart lingonberry jam that creates a unique balance of flavors. The dish is an important part of traditional Swedish home cooking and appears both in everyday meals and on festive occasions.
 
 _The recipe yields approximately the number of meatballs shown in the image above._
@@ -36,7 +37,7 @@ _The recipe yields approximately the number of meatballs shown in the image abov
 ![[misc/recept/köttbullar-2.png]]
 Swedish meatballs are served with brown sauce and lingonberry jam or blackcurrant jelly (as at IKEA). This combination may seem unusual at first to many in Portugal, but most people end up enjoying it. They can also be served with Portuguese marmalade.
 
----
+***
 
 🇵🇹 **As almôndegas suecas** são um dos pratos mais conhecidos e apreciados da Suécia, frequentemente servidas com puré de batata, molho de natas e compota de arando (lingonberry). As pequenas e suculentas almôndegas são normalmente feitas com uma mistura de carne de vaca e porco picada, temperadas com cebola, sal, pimenta e, por vezes, pimenta-da-jamaica, o que lhes confere um sabor suave mas característico. Para um público português, podem lembrar as “almôndegas”, mas distinguem-se pelo seu molho cremoso e pela compota agridoce de arando, que cria um equilíbrio de sabores único. Este prato é uma parte importante da cozinha tradicional sueca, sendo servido tanto em refeições do dia a dia como em ocasiões festivas.
 
@@ -71,5 +72,6 @@ _Esta receita rende aproximadamente a quantidade de almôndegas mostrada na imag
 
 ![[misc/recept/köttbullar-2.png]]
 As almôndegas suecas são servidas com molho castanho e compota de arando ou geleia de groselha preta (como no IKEA). Esta combinação pode parecer estranha ao início para muitos portugueses, mas a maioria acaba por gostar. Também podem ser servidas com marmelada portuguesa.
+
 
 ![[misc/recept/köttbullar.jpeg]]

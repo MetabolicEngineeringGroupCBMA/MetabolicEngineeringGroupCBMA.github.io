@@ -2,11 +2,12 @@
 publish: true
 ---
 
-The **KanMX4 marker** is a selection marker gene widely used in molecular biology, particularly in yeast genetics.
 
-It consists of a kanamycin resistance gene from _Escherichia coli_ transposon Tn903 ([V00359](https://www.ncbi.nlm.nih.gov/nuccore/V00359)) fused to a promoter and terminator sequences that are functional in yeast. The gene confers resistance to the antibiotic G418 (geneticin), which allows for the selection of cells that have successfully integrated the KanMX4 marker into their genome.
+The **KanMX4 marker** is a selection marker gene widely used in molecular biology, particularly in yeast genetics. 
 
-The most popular version of this resistance gene combines the marker with the promoter and terminator of the translation elongation factor 1α (TEF1) gene of _Ashbya gossypii_  This combination is called "KanMX4".
+It consists of a kanamycin resistance gene from *Escherichia coli* transposon Tn903 ([V00359](https://www.ncbi.nlm.nih.gov/nuccore/V00359)) fused to a promoter and terminator sequences that are functional in yeast. The gene confers resistance to the antibiotic G418 (geneticin), which allows for the selection of cells that have successfully integrated the KanMX4 marker into their genome.
+
+The most popular version of this resistance gene combines the marker with the promoter and terminator of the translation elongation factor 1α (TEF1) gene of *Ashbya gossypii*  This combination is called "KanMX4".
 
 This system is especially valuable in gene knockout experiments, where the marker is used to replace or disrupt a target gene, facilitating the study of gene function. The KanMX4 cassette is versatile and can be used in various organisms, making it a powerful tool in genetic engineering and functional genomics. For example, it confers resistance in E. coli to kanamycin.
 

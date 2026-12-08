@@ -2,6 +2,8 @@
 publish: true
 ---
 
+
+
 Camilla Hamid - Mina bästa chokladbollar
 Portioner: 30
 
@@ -18,12 +20,14 @@ kokosflingor att rulla chokladbollarna i
 
 Dela recepte
 
+
 Lägg alla ingredienser förutom kokosflingorna i en matberedare. Mixa ihop till en krämig smet.
 
 Har du ingen matberedare så kan du först mixa havregrynen i en mixer och sedan mosa ihop ingredienserna med händerna.
 
 Forma smeten till bollar. Rulla i kokosflingor.
 Servera direkt eller förvara i kylskåpet.
+
 
 <https://mykitchenstories.se/mina-basta-chokladbollar/>
 

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 1 dl rökt paprikapulver
 1 dl vitlökspulver
 1 dl mörkt socker (Muscovadosocker eller farinsocker)

@@ -2,8 +2,9 @@
 publish: true
 ---
 
+
 ![[misc/recept/glögg.jpg]]
-Slopa köpeglögg och juldryck som tar veckor att förbereda. Fira in första advent med en snabb hemmagjord glögg.
+Slopa köpeglögg och juldryck som tar veckor att förbereda. Fira in första advent med en snabb hemmagjord glögg. 
 
 Här är receptet som är enkelt, snabbt – och gott.
 
@@ -23,7 +24,6 @@ Rödvinsglögg
 1 dl vatten
 
 Gör så här:
-
 1. Lägg kanelstänger, kryddnejlikor och kardemummakärnor i en kastrull. Häll i vattnet.
 2. Koka upp blandningen och sänk sedan värmen så att vattnet sjuder.
 3. Häll i socker och rör runt tills sockret har löst upp sig.

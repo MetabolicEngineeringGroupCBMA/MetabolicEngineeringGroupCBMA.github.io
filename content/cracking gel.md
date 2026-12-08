@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 <http://stanxterm.aecom.yu.edu/wiki/index.php?page=Cracking_gel_method>
 
 Sucrose 25 g

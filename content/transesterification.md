@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Methylation or Trans-esterification (Lund, Dept of Biotechnology)
 
 Prepare 2% Sulfuric acid in methanol (2 mL concentrated H2SO4 in 100 mL Methanol).

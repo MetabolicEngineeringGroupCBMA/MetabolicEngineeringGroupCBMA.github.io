@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 [![](midiprep.png)](https://youtu.be/WZbAfQ58eCw)
 
 This protocol shows plasmid preparation from 100 mL

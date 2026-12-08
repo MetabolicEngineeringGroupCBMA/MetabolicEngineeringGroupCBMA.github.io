@@ -2,10 +2,10 @@
 publish: true
 ---
 
+
 ### Gel#3
 
 Summary:
-
 - Run gel with colony PCR products from LAB6
 - Inoculate 1 mL yeast cultures for plasmid rescue from liquid medium.
 - Prepare solid [[LB]] Lennox medium for LAB8

@@ -2,9 +2,10 @@
 publish: true
 ---
 
+
 # Plasmid rescue from _S. cerevisiae_ using alkaline lysis or a plasmid mini-prep kit
 
-This protocol allows the isolation of small quantities of plasmid DNA from _Saccharomyces cerevisiae_ for the subsequent transformation of _E. coli_ (i.e. plasmid rescue). An alkaline lysis protocol or miniprep kit for _E. coli_ is needed for this procedure. We have successfully used the following protocol and kits:
+This protocol allows the isolation of small quantities of plasmid DNA from *Saccharomyces cerevisiae* for the subsequent transformation of *E. coli* (i.e. plasmid rescue). An alkaline lysis protocol or miniprep kit for *E. coli* is needed for this procedure. We have successfully used the following protocol and kits:
 
 | Protocol                                                                                                                                                                                   |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -14,7 +15,7 @@ This protocol allows the isolation of small quantities of plasmid DNA from _Sacc
 | Grisp [GRS Plasmid Purification Kit](https://grisp.pt/produto/grs-plasmid-purification-kit-mini/)                                                                                          |
 | NZYtech [NZYMiniprep kit](https://www.nzytech.com/products-services/molecular-biology/dna-rna-purification/plasmid-dna-purification/miniprep/mb010) ([[mb010_ifu_en_v2401.pdf\|protocol]]) |
 
-1. Spin down yeast cells from ~2 mL of overnight culture for 10-30 s. Alternatively, scrape some biomass from a plate (the fresher, the better) and resuspend it in 1 mL of water.
+1. Spin down yeast cells from \~2 mL of overnight culture for 10-30 s. Alternatively, scrape some biomass from a plate (the fresher, the better) and resuspend it in 1 mL of water.
 2. Spin down the cells for 20-30 s.
 3. Discard the supernatant.
 4. Add the amount of resuspension solution specified in the kit instructions to the cells.
@@ -25,6 +26,6 @@ This protocol allows the isolation of small quantities of plasmid DNA from _Sacc
 9. If many preparations are made in parallel, put the samples on ice or in an ice slurry immediately after neutralizing the lysate (after adding the third buffer).
 10. Follow the rest of the alkaline lysis miniprep kit protocol.
 
-If the kit has an optional wash step to remove nucleases, use it. Elute in a small volume, such as 30 µL, to obtain a higher DNA concentration. Transform _E. coli_ with 10 µL of the eluted DNA. Store the remaining DNA in the fridge or at -20°C. This protocol is more laborious than some simpler procedures, but we consistently obtain more transformants with it.
+If the kit has an optional wash step to remove nucleases, use it. Elute in a small volume, such as 30 µL, to obtain a higher DNA concentration. Transform *E. coli* with 10 µL of the eluted DNA. Store the remaining DNA in the fridge or at -20°C. This protocol is more laborious than some simpler procedures, but we consistently obtain more transformants with it.
 
-Singh, Madhu V, and P Anthony Weil. 2002. “A Method for Plasmid Purification Directly from Yeast.” _Anal. Biochem._ 307 (1): 13–17. <https://doi.org/10.1016/S0003-2697(02)00018-0>.
+Singh, Madhu V, and P Anthony Weil. 2002. “A Method for Plasmid Purification Directly from Yeast.” _Anal. Biochem._ 307 (1): 13–17. [https://doi.org/10.1016/S0003-2697(02)00018-0](https://doi.org/10.1016/S0003-2697\(02\)00018-0).

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Colaboratory, or “Colab” for short, is a product from Google Research.
 
 Colab allows anybody to write and execute arbitrary python code through the browser, and is especially

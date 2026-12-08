@@ -2,17 +2,20 @@
 publish: true
 ---
 
+
 ![[in silico assembly of pYPKa_A_ATF1-20240926073427367.png]]
 
-The pYPKa\_A\_ATF1 is a cloning vector which has the _S. cerevisiae_ alcohol acetyltransferase gene ATF1 / YOR377W. The purpose of this plasmid is to serve as template for a subsequent PCR reaction. The plasmid is made by cloning a PCR product containing the _ATF1_ gene into the _AjiI_ restriction site.
 
-The  _AjiI_ restriction site is blunt, so we do **not** need to digest the PCR product as it has blunt ends already.
 
-Do the following in order to assemble the sequence for the **pYPKa\_A\_ATF1** plasmid _in-silico_:
+The pYPKa_A_ATF1 is a cloning vector which has the *S. cerevisiae* alcohol acetyltransferase gene ATF1 / YOR377W. The purpose of this plasmid is to serve as template for a subsequent PCR reaction. The plasmid is made by cloning a PCR product containing the *ATF1* gene into the *AjiI* restriction site.
+
+The  *AjiI* restriction site is blunt, so we do **not** need to digest the PCR product as it has blunt ends already.
+
+Do the following in order to assemble the sequence for the **pYPKa_A_ATF1** plasmid *in-silico*:
 
 ## 1. PCR simulation
 
-1. Copy the sequence the sequence of the _ATF1_ gene ([CP046095.1](https://www.ncbi.nlm.nih.gov/nucleotide/CP046095.1?report=genbank\&log\$=nuclalign\&blast_rank=1\&RID=KDUDWCZH016\&from=1040471\&to=1042048) ) from Genbank. This is the template for the PCR simulation. Be careful to copy the complete [[Genbank#Genbank format|Genbank]] sequence.
+1. Copy the sequence the sequence of the *ATF1* gene ([CP046095.1](https://www.ncbi.nlm.nih.gov/nucleotide/CP046095.1?report=genbank&log$=nuclalign&blast_rank=1&RID=KDUDWCZH016&from=1040471&to=1042048) ) from Genbank. This is the template for the PCR simulation. Be careful to copy the complete [[Genbank#Genbank format|Genbank]] sequence.
 2. The two primer sequences below (1795 & 1732), used to amplify the ATF1 gene from chromosomal DNA.
 
 ```
@@ -26,14 +29,13 @@ TTAAGGGCCTAAAAGGA
 Assemble the PCR product manually from the primer sequences and the gene sequence.
 
 The PCR product should be 1587 bp long and have a short seguid: `ldseguid=cVE4g6`, check this by using the fingerprint button in ApE.
-
-## 2. _in-silico_ cloning
+## 2. *in-silico* cloning
 
 Get the pYPKa sequence [file](https://github.com/MetabolicEngineeringGroupCBMA/public-sequences/blob/main/YeastPathwayKit/sequences/pYPKa.gb) and open it in ApE. You can do this by saving the file to your computer and
-dragging the sequence file to the empty ApE window. See the result below.
+dragging the sequence file to the empty ApE window. See the result below. 
 The pYPKa sequence should have 3128 bp and seguid `cdseguid=IFLMpKpCGZio0R0YkGSfqPaKKiw`.
 
-![[in silico assembly of pYPKa_A_ATF1-20240709173627486.png]]
+ ![[in silico assembly of pYPKa_A_ATF1-20240709173627486.png]]
 
 Find the [AjiI](http://rebase.neb.com/rebase/enz/AjiI.html) or [BtrI](http://rebase.neb.com/rebase/enz/BtrI.html)  or  [BmgBI](http://rebase.neb.com/rebase/enz/BmgBI.html) restriction site (They have the same specificity) . Use the Enzymes>Enzyme selector option and try to find the AjiI restriction site.
 
@@ -54,6 +56,6 @@ Calculate the **size** and complete **seguid checksum** of the resulting plasmid
 
 The expected size is 4715 bp and the short seguid checksum is `cdseguid=EsiXAn`.
 
-Compare your result with that of your colleagues. Save the new sequence file on your computer under the name **pYPKa\_A\_ScATF1.gb**.
+Compare your result with that of your colleagues. Save the new sequence file on your computer under the name **pYPKa_A_ScATF1.gb**.
 
-You can now continue to the assembly of the _AFT1_ TU-vector [[in silico assembly of pTA1_TDH3_ScATF1_PGI1|pTA1_TDH3_ScATF1_PGI1]].
+You can now continue to the assembly of the *AFT1* TU-vector [[in silico assembly of pTA1_TDH3_ScATF1_PGI1|pTA1_TDH3_ScATF1_PGI1]].

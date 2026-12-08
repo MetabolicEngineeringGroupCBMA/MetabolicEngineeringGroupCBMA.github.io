@@ -2,9 +2,10 @@
 publish: true
 ---
 
+
 # Download and extract WinPython onto your Desktop
 
-This guide shows how to download WinPython and unpack it into a folder on your Windows Desktop.
+This guide shows how to download WinPython and unpack it into a folder on your Windows Desktop. 
 
 The screenshots use **WinPython64-3.14.7.0slim.exe**.
 
@@ -22,14 +23,13 @@ Double-click `WinPython64-3.14.7.0slim.exe` on your Desktop. It is a **self-extr
 
 Windows may display **“Windows protected your PC”**, as shown below. Click **More info** to see the filename and the additional button.
 
-![Windows SmartScreen warning with the More info link](winpython-01-smartscreen-more-info.png)
+![Windows SmartScreen warning with the More info link](<Mestrado em Biologia Computacional Molecular e Ambiental/images/winpython-01-smartscreen-more-info.png>)
 
 Click **Run anyway** to continue.
 
-![Expanded SmartScreen warning showing the WinPython filename and Run anyway button](winpython-02-smartscreen-run-anyway.png)
+![Expanded SmartScreen warning showing the WinPython filename and Run anyway button](<Mestrado em Biologia Computacional Molecular e Ambiental/images/winpython-02-smartscreen-run-anyway.png>)
 
 If no warning appears, continue to the next step.
-
 ## 3. Extract the files onto your Desktop
 
 1. If the extractor asks for a destination, use its browse button to select **Desktop**. Select the Desktop folder itself; WinPython will create its own folder inside it.
@@ -38,13 +38,13 @@ If no warning appears, continue to the next step.
 
 The screenshot below shows extraction in progress at **16%**.
 
-![WinPython extraction progress window](winpython-03-extraction-progress.png)
+![WinPython extraction progress window](<Mestrado em Biologia Computacional Molecular e Ambiental/images/winpython-03-extraction-progress.png>)
 
 ## 4. Check the extracted folder
 
 When extraction finishes, look on your Desktop for a folder named **`WPy64-31470`**. Windows may shorten the displayed name to `WPy64-31...`, as in the screenshot.
 
-![Extracted WinPython folder on the Windows Desktop](Mestrado em Biologia Computacional Molecular e Ambiental/images/winpython-04-desktop-folder.png)
+![Extracted WinPython folder on the Windows Desktop](<Mestrado em Biologia Computacional Molecular e Ambiental/images/winpython-04-desktop-folder.png>)
 
 Double-click the folder to check that it opens and contains the extracted files. You now have WinPython unpacked on your Desktop. The folder contains the usable installation; the downloaded `.exe` is the compressed archive you used to create it.
 

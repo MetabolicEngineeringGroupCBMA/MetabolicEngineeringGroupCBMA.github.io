@@ -2,17 +2,15 @@
 publish: true
 ---
 
-### Plasmid rescue - Yeast DNA preparation & _E. coli_ transformation
+
+### Plasmid rescue - Yeast DNA preparation & *E. coli* transformation
 
 [[material#LAB8]]
 Summary:
-
 - Prepare crude yeast DNA from cultures prepared in LAB7.
-- Transform _E. coli_ with crude yeast DNA.
+- Transform *E. coli* with crude yeast DNA.
 - Plate E. coli on Petri dishes with solid LB medium from LAB7
-
-#### Plasmid preparation from _S. cerevisiae_, one per student
-
+#### Plasmid preparation from *S. cerevisiae*, one per student
 1. Each student has at least one Eppendorf tube with S. cerevisiae frozen cells from LAB7.
 2. Add 200 µL **P1** solution to the frozen cells
 3. Add 200 µl of glass beads (about one full 0.2 mL PCR tube).
@@ -25,7 +23,7 @@ Summary:
 10. Spin (centrifuge) tubes for 10 min at highest speed.
 11. While the tubes are spinning, prepare one 1.5 mL Eppendorf tube with 1 mL **96-100% ethanol**
 12. Transfer 400-500 µL of the supernatant from the centrifugation to the tube with ethanol.
-13. Invert tube slowly ~10 times to mix.
+13. Invert tube slowly \~10 times to mix.
 14. Spin (centrifuge) tubes for 10 min at highest speed.
 15. Remove all liquid by decanting.
 16. Add 1 mL **70% ethanol** to the tube
@@ -35,9 +33,7 @@ Summary:
 20. Dry the DNA for 5 min at **50°C**.
 21. Add 50 µL of **TE buffer** to the precipitated DNA and vortex briefly to dissolve.
 22. Label your tube with the number in the Google sheet next to your name.
-
 #### E. coli transformations, one per student
-
 1. Add the 10 µL of the plasmid DNA to the tube with competent cells, flick the tube a few times to mix. Do **NOT** vortex the cells at this point.
 2. prepare a cup with ice/water slurry.
 3. Incubate for 5-10 min on ice.

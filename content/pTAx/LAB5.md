@@ -2,13 +2,14 @@
 publish: true
 ---
 
-### _In-silico_ assembly of plasmid & Plate streak
+
+### *In-silico* assembly of plasmid & Plate streak
 
 [[material#LAB5]]
 
 ![[pTAx/EGB25_001-1.jpeg|506x395]]
 
-#### _In-Silico_ PCR simulation
+#### *In-Silico* PCR simulation
 
 The objective of this task is to simulate the outcome  of each of the five PCR product used to make the vector.
 
@@ -21,11 +22,12 @@ The objective of this task is to simulate the outcome  of each of the five PCR p
 > [!TIP]
 > Before you start, think about the most practical way to solve this task.
 
-#### _In-Silico_ Assembly by gap-repair
+#### *In-Silico* Assembly by gap-repair
 
 1. Use the Assembly simulator ([here](https://pydnaweb.streamlit.app/)) to join the five sequences.
 2. Annotate your sequence with [pLannotate](http://plannotate.barricklab.org)
 3. Add the size and cdseguid checksum for your plasmid as well as the sequence to the LAB5 tab in the Course Google Sheet.
+
 
 #### Streak plate for colony PCR
 

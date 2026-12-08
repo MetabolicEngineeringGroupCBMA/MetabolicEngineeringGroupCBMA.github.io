@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # The Unix philosophy and BASH scripting
 
 ## The shell and the Unix philosophy
@@ -10,7 +11,7 @@ Unix is a multi-user, and multitasking computer operating system created in 1969
 
 Linux is a free, open-source Unix-like operating system. While it was built from scratch and does not contain original Unix code, it mimics Unix design, commands, and file structures.
 
-The Unix philosophy is a minimalist approach to software design created by pioneers like Ken Thompson, Dennis Ritchie, and Doug McIlroy at Bell Labs.
+The Unix philosophy is a minimalist approach to software design created by pioneers like Ken Thompson, Dennis Ritchie, and Doug McIlroy at Bell Labs. 
 
 Core Principles:
 
@@ -25,13 +26,12 @@ Core Principles:
 
 A terminal provides an interface to a shell. An operating system shell is named a "shell" because it forms the outermost layer surrounding the core of the operating system (the kernel). The Bourne Again SHell == BASH is a popular shell.
 
-Bash is also an interpreter that can execute code in a similar way to R an Python.
+Bash is also an interpreter that can execute code in a similar way to R an Python. 
 
 Use Bash on Linux, macOS or through Git Bash/WSL+Ubuntu on Windows
 ![[Mestrado em Biologia Computacional Molecular e Ambiental/BASHp0qpiu.png]]
 
 Command shell and PowerShell looks similar but use different syntax.
-
 - [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/overview)
 - [Windows Command Shell](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd)
 - [bash](https://www.gnu.org/software/bash/) - popular on Linux
@@ -87,7 +87,7 @@ mv old.fasta new.fasta  # Move or rename a file
 rm results/ls_orchidy.fasta  # Remove a file
 ```
 
-Paths:
+Paths: 
 
 ```bash
 18:10 $ cd /  # filesystem root on linux
@@ -178,6 +178,7 @@ grep -c '^>' ls_orchid.fasta  # Count sequence headers
 
 Programs can read **stdin**, write results to **stdout**, and write diagnostics to **stderr**.
 
+
 The pipe (`|`) sends the standard output of `appA` to the standard input of `appB`
 
 ```bash
@@ -212,7 +213,6 @@ awk -F '\t' 'NR == 1 || $4 < 5e-8' variants.tsv > significant.tsv
 
 This retains the header and filters data rows numerically. Inspect the actual header and column order first; the example assumes valid numeric p-values without missing values.
 -->
-
 ## Compressed biological data
 
 - `gzip file.fastq`: compress a file; normally replaces the original.
@@ -275,6 +275,10 @@ The first line is the **shebang**; `"$1"` is the first script argument.
 6. Turn the commands into a script and repeat across input files.
 
 Important concepts not covered here: `sed`, advanced regular expressions, process substitution and job control.
+
+
+
+
 
 <!--# BASH scripting / pipelines, The Unix philosophy
 

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### 2x PCR mastermix
 
 Using a PCR master-mix saves time and improves PCR reproducibility, especially if many reactions are prepared. For a standard PCR reaction, half of the final volume should be
@@ -18,7 +19,7 @@ used, for example 25 µL 2x PCR mastermix for a 50 µL PCR reaction. Scale up or
 
 See [[standard pcr protocol]].
 
-### 1.5x Green PCR mastermix (mastermix with PCR compatible loading buffer)
+###  1.5x Green PCR mastermix (mastermix with PCR compatible loading buffer)
 
 The 2xPCR mastermix can be combined with a PCR compatible loading buffer such as the in described in the table below. This saves time if you have many samples as they can be loaded directly on a gel. Use 33 µL of the 1.5x Green PCR mastermix for a 50 µL PCR reaction. Scale up or down as needed.
 
@@ -27,20 +28,20 @@ The 2xPCR mastermix can be combined with a PCR compatible loading buffer such as
 | 2x PCR mastermix                                                   | 25  |
 | [[6x DNA loading buffer\|6 x DNA loading buffer (PCR compatible)]] | 8   |
 | Total                                                              | 33  |
-
 ### For MEC lab members:
 
 This [google sheet](https://docs.google.com/spreadsheets/d/1KWIgyq6alo-SgLN6TYQieGoHQNPxkIb1-JcRGnsbUoc/edit#gid=849990250) contains the recipe above. Create a new tab named after the date of preparation in [ISO 8601](https://xkcd.com/1179) format.
 Copy paste an old recipe and modify if necessary.
 
+
 ### Testing
 
-Since we make our own master mix, we need a standardized test mix. Primers 18 and 19 amplify a 1288 bp PCR product from the DFR1 locus in _S. cerevisiae_. This PCR reaction is very robust and gives a high yield. We use the following mix where final primer concentration is 0.5 µM:
+Since we make our own master mix, we need a standardized test mix. Primers 18 and 19 amplify a 1288 bp PCR product from the DFR1 locus in *S. cerevisiae*. This PCR reaction is very robust and gives a high yield. We use the following mix where final primer concentration is 0.5 µM:
 
 - 78 µL H2O
 - 10 µL Primer (10 µM) `19_D-DFR1 GACTCAGACAGGTTGAAAAGAAGAC`
 - 10 µL Primer (10 µM) `18_A-DFR1 CAAAGGTTTGGTTTTCAGTTAAGAA`
-- 2 µL Chromosomal DNA from _S. cerevisiae_
+- 2 µL Chromosomal DNA from *S. cerevisiae*
 
 Add 5 µL of the test mix to  5 µL of 2x master mix and run the PCR program below: [Source](https://link.springer.com/book/10.1007/978-1-0716-3358-8)
 

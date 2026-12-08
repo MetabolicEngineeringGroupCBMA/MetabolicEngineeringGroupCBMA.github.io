@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # [Lysogeny-Broth](http://en.wikipedia.org/wiki/Lysogeny_broth) (LB)
 
 ![[LB.png|500x549]]
@@ -24,15 +25,14 @@ Put the flask on the autoclave trolley and fill in the form. Sr. Luis will put t
 
 ### Antibiotics
 
-If the media need antibiotics, there are two ways to add it. If all plates need the same antibiotic, it is easiest to add the antibiotics to the medium before pouring the plates. Add antibiotics after cooling down the media bottle to ~50°C (cold enough to touch).
+If the media need antibiotics, there are two ways to add it. If all plates need the same antibiotic, it is easiest to add the antibiotics to the medium before pouring the plates. Add antibiotics after cooling down the media bottle to \~50°C (cold enough to touch).
 
 ### Common antibiotic concentrations:
 
 - 100 µg/mL [[antibiotics#Ampicillin stock solution (x 1000)|Ampicillin]] (Stock solution is x 1000 concentrated = 100 mg/mL)
 - 50 µg/mL  [[antibiotics#Kanamycin (1000X stock at 50 mg/ml)|Kanamycin]] (Stock solution is x 1000 concentrated = 50 mg/mL)
 
-If you need plates with different antibiotics or plates with and without, you can also add the antibiotic to the surface of a solid plate. Add some sterile glass spheres to the plate. Add a puddle of ~200 µL sterile water and about 20 µL of a x 1000 concentrated antibiotic (We assume a plate volume of ~20 mL). Shake the beads to spread and dry under sterile hood if needed.
-
+If you need plates with different antibiotics or plates with and without, you can also add the antibiotic to the surface of a solid plate. Add some sterile glass spheres to the plate. Add a puddle of \~200 µL sterile water and about 20 µL of a x 1000 concentrated antibiotic (We assume a plate volume of \~20 mL). Shake the beads to spread and dry under sterile hood if needed.
 ### LB-Luria (50 mL) from stock solutions
 
 - 12.5 mL [[P40Y20]] autoclaved Peptone/Yeast extract stock solution.

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # Lectures
 
 🚧
@@ -9,10 +10,10 @@ publish: true
 # Theoretical-Practical classes
 
 Best practices:
-
 1. Keep all files and software like ApE in one folder
 2. Use the Editpad Online text [editor](https://www.editpad.org/) (or similar) to collect responses to the questions
 3. Each document contain around 5-10 questions. The student should to keep a text file with answers in this [[format]]:
+
 
 | #        | Title                                                              |
 | -------- | ------------------------------------------------------------------ |
@@ -52,7 +53,6 @@ Best practices:
 | [[TP35]] | Chemical Thermodynamics                                            |
 | [[TP36]] | Metabolism                                                         |
 | [[TP37]] | Metabolism II                                                      |
-
 # Practical classes
 
 - [[pTAx/pTAx plasmid construction]]

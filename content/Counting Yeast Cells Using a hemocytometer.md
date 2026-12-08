@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Introduction
 
 The hemacytometer has been an essential tool for hematologists, medical practitioners, biologist and now

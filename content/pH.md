@@ -2,7 +2,10 @@
 publish: true
 ---
 
-$$
+
+
+
+$$  
 \mathrm{pH} = -\log_{10}\left(a_{\mathrm{H}^+}\right)  
 \approx -\log_{10}\left(\frac{[\mathrm{H}^+]}{\mathrm{M}}\right)  
 $$

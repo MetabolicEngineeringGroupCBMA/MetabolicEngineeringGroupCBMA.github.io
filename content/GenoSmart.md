@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ![[files/2020-06-09/TransilluminatorGenoSmart.jpeg]]
 
 ## GenoSmart (VWR)
@@ -10,6 +11,7 @@ Transilluminator with 768 x 582 pixel camera.
 
 Using a GenoSmart you can produce images of electrophoresis gels stained
 with any of these dyes:
+
 
 - Coomassie Blue
 - Silver Stain

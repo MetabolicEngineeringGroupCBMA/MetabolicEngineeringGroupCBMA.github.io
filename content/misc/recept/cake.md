@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ## Bolo de Chocolate (Rosana)
 
 200 g farinha branca de neve com fermento
@@ -42,7 +43,7 @@ Por cima da cobertura de chocolate adicionar amêndoa torrada e pepitas chocolat
 
 **Pode rechear bolo chocolate com mousse de café**
 
-Depois de retirar bolo do forno esperar até arrefecer. Cortar o bolo em 3 camadas com cortador bolos (Ex. <https://www.ikea.com/pt/pt/p/smaksam-conjunto-decoracao-p-bolos-10257033/>) e rechear com mousse de café. Depois cobrir com a cobertura de chocolate, amêndoa torrada e pepitas.
+Depois de retirar bolo do forno esperar até arrefecer. Cortar o bolo em 3 camadas com cortador bolos (Ex. [https://www.ikea.com/pt/pt/p/smaksam-conjunto-decoracao-p-bolos-10257033/](https://www.ikea.com/pt/pt/p/smaksam-conjunto-decoracao-p-bolos-10257033/)) e rechear com mousse de café. Depois cobrir com a cobertura de chocolate, amêndoa torrada e pepitas.
 
 **Mousse de Café**
 
@@ -59,6 +60,12 @@ Depois de retirar bolo do forno esperar até arrefecer. Cortar o bolo em 3 camad
 2 folhas de gelatina
 
 Juntar o açúcar, sal e a farinha maizena e misturar bem com os 350 ml de café quente. Levar ao lume médio, mexendo sempre, até engrossar (cerca de 4 minutos). Tapar com uma película e deixar arrefecer completamente. Quando estiver frio, bater um pacote de natas em castelo. Bater também o creme de café e juntar às natas. Demolhar 2 folhas de gelatina em água fria, derrete-las com um pouco de café e juntar ao preparado anterior. Misturar bem com a batedeira eléctrica.
+
+
+
+
+
+
 
 ## Chocolate cake (Rosana)
 
@@ -86,6 +93,7 @@ Add the water, oil and egg yolks and beat with an electric mixer, until the doug
 
 Place in a preheated oven at 180 ° C for about 40 minutes. Unmold warm.
 
+
 **Chocolate cover**
 
 200 g culinary chocolate
@@ -98,9 +106,9 @@ Melt the chocolate in a double boiler with the butter. Mix the cream and stir we
 
 Over the chocolate topping add toasted almonds and chocolate chips.
 
-\*\* You can stuff chocolate cake with coffee mousse \*\*
+** You can stuff chocolate cake with coffee mousse **
 
-After removing cake from the oven, wait until cool. Cut the cake in 3 layers with a cake cutter (Ex. \[<Https://www.ikea.com/en/en/p/smaksam-conjunto-decoracao-p-bolos-10257033//201(https>:\<//www.ikea> .com / en / pt / pt / p / smaksam-Conjunto-decoracao-p-cakes-10257033 /)) and fill with coffee mousse. Then cover with chocolate, roasted almond and nuggets.
+After removing cake from the oven, wait until cool. Cut the cake in 3 layers with a cake cutter (Ex. [<Https://www.ikea.com/en/en/p/smaksam-conjunto-decoracao-p-bolos-10257033//201(https>:<//www.ikea> .com / en / pt / pt / p / smaksam-Conjunto-decoracao-p-cakes-10257033 /)) and fill with coffee mousse. Then cover with chocolate, roasted almond and nuggets.
 
 **Coffee Mousse**
 
@@ -118,6 +126,15 @@ After removing cake from the oven, wait until cool. Cut the cake in 3 layers wit
 
 Add sugar, salt and cornstarch flour and mix well with 350 ml of hot coffee. Bring to medium heat, stirring constantly, until it thickens (about 4 minutes). Cover with a film and allow to cool completely. When it is cold, beat a packet of cream in a castle. Beat the coffee cream and add the cream. Soak 2 sheets of gelatin in cold water, melt them with a little coffee and add to the previous preparation. Mix well with the electric mixer.
 
+
+
+
+
+
+
+
+
+
 ### Bolo de laranja
 
 5 ovos
@@ -129,6 +146,7 @@ sal q.b.
 manteiga qb
 
 Bater as gemas com o açúcar até obter um creme esbranquiçado (cerca de 5 minutos com a batedeira). Juntar a raspa e sumo de laranja. Bater as claras em castelo com uma pitada de sal fino. Juntar metade das claras ao preparado anterior. Juntar metade da farinha e fermento e envolver. Juntar as restantes claras e a restante farinha. Barrar com manteiga uma forma de alumínio e polvilhar com farinha. Verter o preparado. Levar ao forno pré-aquecido a 180 ºC durante cerca de 40 minutos.
+
 
 ### Orange cake
 

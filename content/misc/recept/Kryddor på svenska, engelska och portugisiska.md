@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Jag har gjort en tabell med kryddor på svenska, engelska och portugisiska. Kan vara till hjälp om man vill laga svensk mat i portugal. Länkarna går till wikipedia på respektive språk.
 
 | Svenska                                                            | English                                                                      | Português                                                                                      |
@@ -14,7 +15,7 @@ Jag har gjort en tabell med kryddor på svenska, engelska och portugisiska. Kan 
 | [Sirap](https://sv.wikipedia.org/wiki/Sirap)                       | [Treacle](https://en.wikipedia.org/wiki/Treacle)                             | [Melaço](https://pt.wikipedia.org/wiki/Mela%C3%A7o)                                            |
 | [Pomerans](https://sv.wikipedia.org/wiki/Pomerans)                 | [Bitter orange](https://en.wikipedia.org/wiki/Bitter_orange)                 | [Laranja-azeda](https://pt.wikipedia.org/wiki/Laranja-azeda)                                   |
 | [Dill](https://sv.wikipedia.org/wiki/Dill)                         | [Dill](https://en.wikipedia.org/wiki/Dill)                                   | [Endro, Aneto](https://pt.wikipedia.org/wiki/Endro)                                            |
-| [Persilja](https://sv.wikipedia.org/wiki/Persilja)                 | [Parsley](https://en.wikipedia.org/wiki/Parsley)                             | [Salsa](https://pt.wikipedia.org/wiki/Salsa_\(planta\))                                          |
+| [Persilja](https://sv.wikipedia.org/wiki/Persilja)                 | [Parsley](https://en.wikipedia.org/wiki/Parsley)                             | [Salsa](https://pt.wikipedia.org/wiki/Salsa_(planta))                                          |
 | [Spiskummin](https://sv.wikipedia.org/wiki/Spiskummin)             | [Cumin](https://en.wikipedia.org/wiki/Cumin)                                 | [Cominho](https://pt.wikipedia.org/wiki/Cominho)                                               |
 | [Basilika](https://sv.wikipedia.org/wiki/Basilika_%28v%C3%A4xt%29) | [Basil](https://en.wikipedia.org/wiki/Basil)                                 | [Manjericão-de-folha-larga](https://pt.wikipedia.org/wiki/Manjeric%C3%A3o-de-folha-larga)      |
 | [Oregano](https://sv.wikipedia.org/wiki/Kungsmynta)                | [Oregano](https://en.wikipedia.org/wiki/Oregano)                             | [Orégano](https://pt.wikipedia.org/wiki/Or%C3%A9gano)                                          |

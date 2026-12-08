@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### Preparation of Penn State DNA ladders
 
 This procedure is based on the [CAVAN low cost plasmid miniprep protocol without kit (super snik)](https://github.com/MetabolicEngineeringGroupCBMA/MetabolicEngineeringGroupCBMA.github.io/wiki/CAVAN-low-cost-plasmid-miniprep-protocol-without-kit-%28super-snik%29) and uses the same solutions
@@ -14,11 +15,11 @@ Ladder preparation:
 - Resuspend each pellet with 3 mL of Resuspension solution (vortex)
 - Aliquot each suspension in  600 µL volumes in 2 mL tubes (10-12 tubes for each plasmid)
 - Add 600 µL Lysis solution and invert 3X (do NOT vortex)
-- Incubate for ~3 min 30 s (no longer than  5 minutes!)
+- Incubate for \~3 min 30 s (no longer than  5 minutes!)
 - Add 600 µL Neutralization solution and invert 3X (do NOT vortex)
 - Incubate up to 5 minutes
 - Spin down for 30 min at 14000 RPM at 4°C
-- Aliquot supernatant in  1 mL volumes in 2 mL tubes (~20 tubes each plasmid)
+- Aliquot supernatant in  1 mL volumes in 2 mL tubes (\~20 tubes each plasmid)
 - Add 1 mL of Isopropanol (precipitation)
 - Vortex and incubate 2 min at RT
 - Spin down for 1 h (14000 RPM)
@@ -37,6 +38,19 @@ Ladder preparation:
 - Inactivate restriction enzymes by incubating 30 min at 80ºC
 - In a 2 mL tube, mix 250 µL of EcoRV digested pPSU1, 250 µL of EcoRV digested pPSU2,250 µL of NcoI(or BglII) digested pPSU1 and 250 µL of NcoI(or BglII) digested pPSU2. Add 1 mL of loading buffer (2X or of greater concentration)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 Plasmids [pPSU1](http://www.addgene.org/89439) (10kb) and [pPSU2](https://www.addgene.org/89566) (7.75kb) are
 two plasmids that can be used to create DNA molecular weight markers
 (DNA ladders) for size comparisons on agarose or polyacrylamide gels.
@@ -46,13 +60,15 @@ Molecular Weight Markers. Sci Rep 2017;7:2438.](https://www.nature.com/articles/
 
 A mixture of both plasmids cut with PstI produces a 100 bp ladder while digestion with EcoRV yields a 1 kb ladder.
 
-![penn\_state\_ladders](penn_state_ladders.png)
+![penn_state_ladders](penn_state_ladders.png)
 
-![penn\_state](penn_state.jpg)
+![penn_state](penn_state.jpg)
 
-![PSU\_DNA\_Ladders-01](PSU_DNA_Ladders-01.png)
+![PSU_DNA_Ladders-01](PSU_DNA_Ladders-01.png)
 
 [Preparation-of-Penn-State-DNA-ladders](Preparation-of-Penn-State-DNA-ladders.pdf)
+
+
 
 ![](Preparation-of-Penn-State-DNA-ladders-1.png)
 

@@ -4,16 +4,17 @@ aliases:
   - snik-prep
 ---
 
-# Low-cost _E. coli_ plasmid alkaline lysis mini-prep
 
-Also known as _snik-protokollet_ from [TMB](https://www.ple.lth.se/en/applied-microbial-physiology). A short version of this protocol can be found [[snik-short|here]].
+# Low-cost *E. coli* plasmid alkaline lysis mini-prep
+
+Also known as *snik-protokollet* from [TMB](https://www.ple.lth.se/en/applied-microbial-physiology). A short version of this protocol can be found [[snik-short|here]].
 
 ## How The Alkaline Lysis Method Works
 
-Three buffers, P1, P2, and P3, are used.
+Three buffers, P1, P2, and P3, are used. 
 
 - **P1** is the resuspension buffer (pH 8.0), containing Tris-HCl, EDTA, and optionally RNase A.
-- **P2** is the alkaline lysis buffer, containing SDS and NaOH.
+- **P2** is the alkaline lysis buffer, containing SDS and NaOH. 
 - **P3** is the neutralization buffer, containing potassium acetate (pH 5.5).
 
 Alkaline lysis separates plasmid DNA from bacterial chromosomal DNA and other cell components. In P1, EDTA binds divalent ions, inhibiting DNases, while RNase A breaks down RNA after lysis. P2 contains SDS, which disrupts cell membranes and denatures proteins, and NaOH, which denatures DNA (makes the strands separate). Gentle mixing avoids fragmenting chromosomal DNA, as small fragments can contaminate the plasmid preparation.
@@ -26,9 +27,10 @@ Any microcentrifuge can be used for this protocol; the maximum force generated d
 
 ![pico](pico.jpeg)
 
+
 ## Collect cells from liquid culture
 
-1. Grow 1-5 mL of _E. coli_ in a 1.5-2 mL Eppendorf tube at 30-37°C overnight. Larger 2 mL tubes might be better, since mixing seems more efficient. 50 mL glass culture tubes also work well. Tubes can be incubated sideways at 200 rpm.
+1. Grow 1-5 mL of *E. coli* in a 1.5-2 mL Eppendorf tube at 30-37°C overnight. Larger 2 mL tubes might be better, since mixing seems more efficient. 50 mL glass culture tubes also work well. Tubes can be incubated sideways at 200 rpm.
 2. Centrifuge at top speed for 30 s to recover cells.
 3. Resuspend cells in 200 µL of buffer P1. Cells can be vortexed briefly or resuspended by pipetting up and down with a P1000 pipette.
 
@@ -37,6 +39,7 @@ Any microcentrifuge can be used for this protocol; the maximum force generated d
 1. Streak about a quarter to a half of an LB plate containing the necessary antibiotic, using a colony or a freezer stock, and incubate overnight.
 2. On the next day, collect cells from at least 1/4 of the inoculated solid medium using a toothpick with a flat end.
 3. Resuspend the cells in 200 µL of buffer P1. If the cells are hard to resuspend, try to transfer as much of the cell suspension as possible to another tube and leave behind the sticky biomass.
+
 
 ## Alkaline lysis
 
@@ -80,13 +83,13 @@ Any microcentrifuge can be used for this protocol; the maximum force generated d
 
 Any resuspension buffer from a commercial plasmid miniprep kit is probably fine for this.
 
-Done! 🎉
+Done! 🎉 
 Store your DNA in the fridge (4-8°C) or freezer (-20°C).
 
 ## Usage
 
-5 µL of this prep should give a fairly strong band on an agarose gel. 10 µL can be used for restriction digestion to identify correct clones. This DNA can also be used as a template for PCR or to transform _E. coli_, yeast and probably most other organisms. This DNA prep can be purified using a clean-up kit (for example, Qiagen QIAquick PCR purification columns) prior to cloning.
-The DNA is pure enough to digest and use for in vivo gap repair cloning in _S. cerevisiae_.
+5 µL of this prep should give a fairly strong band on an agarose gel. 10 µL can be used for restriction digestion to identify correct clones. This DNA can also be used as a template for PCR or to transform *E. coli*, yeast and probably most other organisms. This DNA prep can be purified using a clean-up kit (for example, Qiagen QIAquick PCR purification columns) prior to cloning.
+The DNA is pure enough to digest and use for in vivo gap repair cloning in *S. cerevisiae*.
 
 ## Notes
 
@@ -94,6 +97,8 @@ This procedure is based on the alkaline lysis procedure described in [Birnboim, 
 
 The procedure takes advantage of the fact that plasmids are relatively small supercoiled DNA
 molecules and bacterial chromosomal DNA is much larger and less supercoiled. This difference in topology allows for selective precipitation of the chromosomal DNA and cellular proteins from plasmids and RNA molecules. The cells are lysed under alkaline conditions, which denatures both nucleic acids and proteins, and when the solution is neutralized by the addition of potassium acetate, chromosomal DNA and proteins precipitate because it is impossible for them to renature correctly (they are so large). Plasmids renature correctly and stay in solution, effectively separating them from chromosomal DNA and proteins.
+
+
 
 ## Solutions
 
@@ -138,13 +143,13 @@ There are two ways to prepare this solution.
 
 Glacial or anhydrous acetic acid is essentially water-free acetic acid.
 It has a density of 1.05 g/mL.
-For one liter, add 3 \* 60.05 = 180.15 g of glacial acetic acid to a 1 L beaker.
+For one liter, add 3 * 60.05 = 180.15 g of glacial acetic acid to a 1 L beaker.
 Add water to about 500 mL.
 Add KOH pellets until the pH is 5.5.
 Be careful not to overshoot the target pH; it may be safer to use a 3 M KOH solution as you approach it.
 
 Alternatively, dissolve 294.5 g potassium acetate powder in 500 mL of water.
-Adjust the pH with glacial acetic acid (~110 mL was needed when this was attempted).
+Adjust the pH with glacial acetic acid (\~110 mL was needed when this was attempted).
 Add water to one liter.
 
 This is probably the key step in the alkaline lysis procedure. The low pH of the potassium acetate solution
@@ -164,24 +169,21 @@ Thus, plasmid DNA remains in solution while proteins and other DNA molecules pre
 ### Further reading
 
 - Birnboim H.C. and Doly J. [A rapid alkaline extraction procedure for screening recombinant plasmid DNA.](https://academic.oup.com/nar/article-abstract/7/6/1513/2380972) _Nucleic Acids Research,_ 1979;**7**(6):1513–23.
-
 - [How to Identify Supercoils, Nicks and Circles in Plasmid Preps](https://bitesizebio.com/13524/how-to-identify-supercoils-nicks-and-circles-in-plasmid-preps)
-
 - [Plasmid vs. Genomic DNA Extraction: The Difference](https://bitesizebio.com/1660/plasmid-v-genomic-dna-extractionthe-difference)
-
 - [Alkaline lysis - Wikipedia](https://en.wikipedia.org/wiki/Alkaline_lysis)
-
 - [The Basics: How Alkaline Lysis Works](https://bitesizebio.com/180/the-basics-how-alkaline-lysis-works)
 
 - [![](http://img.youtube.com/vi/8xEDEJ0DHFA/0.jpg)](http://www.youtube.com/watch?v=8xEDEJ0DHFA "Isolating_Plasmid_DNA.png")
-
 - [![](http://img.youtube.com/vi/pw5jgvKn6dw/0.jpg)](http://www.youtube.com/watch?v=pw5jgvKn6dw "Isolating_Plasmid_DNA.png")
+
+
 
 ### Lista de materiais em Português
 
 2-3 dias antes da aula:
 
-- LB com ampicilina (100 µg/mL) ~ 25-50 mL
+- LB com ampicilina (100 µg/mL) \~ 25-50 mL
 - 10 tubos 2 mL
 
 No dia da aula:
@@ -209,6 +211,11 @@ No dia da aula:
 - Fonte de alimentação
 - Barquinhos de pesagem (plástico)
 
+
+
+
+
+
 ### Notes
 
 CAVAN plasmid miniprep: This procedure is based on the alkaline lysis procedure developed by Birnboim and Doly (Nucleic Acids Research 7:1513, 1979).
@@ -235,7 +242,7 @@ Procedure:
 - Repeat washing step
 - Dry the pellet with a speedvac for 30 min (or overnight in air)
 - Add 50 µL of TE-buffer
-  (no guanidine hydrochloride to permanently inactivate nucleases in nuclease-rich species)
+(no guanidine hydrochloride to permanently inactivate nucleases in nuclease-rich species)
 
 Solutions:
 Resuspension solution: 50 mM Tris-HCl (121,14 g/mol), 10 mM EDTA (292,248 g/mol), 100 µg/mL RNase A, pH 8.0
@@ -272,8 +279,8 @@ precipitates because they bind to each other in a large aggregate, but the plasm
 and don't become part of the large multi-molecule aggregates. Thus, plasmid DNA remains in solution while proteins and other DNA molecules precipitate.
 
 TE-buffer (1X): 1 mM EDTA (292,248 g/mol), 10 mM Tris (121,14 g/mol); HCl pH 8.0
-1 L (10X): 3,722 g EDTA .2H2O  ;  12,114 g Tris
-100 mL (10X): 0,3722 g EDTA .2H2O  ;  1,2114 g Tris
+  	1 L (10X): 3,722 g EDTA .2H2O  ;  12,114 g Tris
+ 	100 mL (10X): 0,3722 g EDTA .2H2O  ;  1,2114 g Tris
 
 TE buffer is commonly used to redissolve DNA because it contains EDTA. The EDTA will chelate magnesium ions, which are a
 cofactor for most nucleases (enzymes that degrade nucleic acids). If your DNA prep becomes contaminated with a nuclease

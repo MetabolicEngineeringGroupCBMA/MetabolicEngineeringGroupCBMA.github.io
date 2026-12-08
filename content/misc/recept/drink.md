@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Kom precis på att jag glömt posta det där drinkreceptet som nämndes för ett tag sen. Här kommer det (källa: Berkeley hang gliding club). Skål!
 
 Mr. Pimm’s Saturday Afternoon Affair
@@ -14,6 +15,7 @@ Ingredients:
 - 4 shakes Angostura Bitters
 - 3 shakes Fee Brothers West Indies Orange Bitters Ginger Beer (Bundaberg, Reed’s, or Cock & Bull) (optional)
 - Tea bag (black, chai, or Bengal Spice) (1 oz = 30 ml)
+
 
 Directions: Juice lemon into ice-filled shaker. Add Cointreau, Pimm’s, and vodka. Add both bitters, plus tea bag (if desired). Shake and strain into highball glass with 3 or 4 ice cubes.
 

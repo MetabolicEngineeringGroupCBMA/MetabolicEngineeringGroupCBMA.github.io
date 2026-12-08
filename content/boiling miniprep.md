@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ## Quick Plasmid Miniprep by boiling
 
 This protocol was copied from one source online using this [link](http://medicine.yale.edu/labs/koelle/Site/Protocols_files/protocol_boiling_plasmid.html)
@@ -14,7 +15,7 @@ from [Holmes & Quigley](https://www.ncbi.nlm.nih.gov/pubmed/6269464) (1981) Anal
 
 3. Pellet bacteria 20-30 sec in microcentrifuge. Remove supernatant by decantation.
 
-4. Suspend cells in 200 µl STET buffer (see below for recipe) by vortexing. Add 20 µl fresh 10 mg/ml \[Lysozyme] (STET and lysozyme can be added together).
+4. Suspend cells in 200 µl STET buffer (see below for recipe) by vortexing. Add 20 µl fresh 10 mg/ml [Lysozyme] (STET and lysozyme can be added together).
 
 5. Place in boiling water bath for 40 seconds. This treatment inactivates DNAses, and denatures proteins and chromosomal DNA.
 
@@ -63,17 +64,17 @@ buffers should kill any DNAse activity. In any case, these strains offer no
 advantages; don't use them.
 
 The most convenient boiling water bath: buy a small electric deep fat fryer
-from a kitchen gadgets store (~\$25). Plug it in and it's boiling in ~4 min.
+from a kitchen gadgets store (\~$25). Plug it in and it's boiling in \~4 min.
 
 Some brands of "eppendorf" style 1.5 ml snap cap tubes have loose fitting caps
 that pop open in the boiling water bath. If you use a good brand this doesn'
 ever happen. Even if the cap pops and the tube falls into the bath and fills
-with water, you can just pick the tube out, remove all but ~500 µl of the
-water, and proceed with the prep as usual (except add ~500 µl isopropanol
+with water, you can just pick the tube out, remove all but \~500 µl of the
+water, and proceed with the prep as usual (except add \~500 µl isopropanol
 instead of 200 µl) and it will work just fine. Some brands of tubes don't pop
 because they have tiny holes in the middle (e.g. Applied Scientific). This is
 great in the boiling prep, but the samples will evaporate in the fridge over a
-period of ~1 month, so these tubes aren't great.
+period of \~1 month, so these tubes aren't great.
 
 An oddity of this prep is that it will not work as a template for PCR reactions perhaps
 it contains some type of inhibitor of Taq polymerase. If you need to PCR using your plasmid

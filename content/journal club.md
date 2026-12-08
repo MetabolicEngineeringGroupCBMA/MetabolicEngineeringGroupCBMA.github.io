@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Four criteria for evaluating a ten minute presentation of a scientific paper in a journal club:
 
 **Understanding of the Paper**: The presenter should demonstrate a clear understanding of the paper's key concepts, methods, and findings. They should be able to explain the paper's main argument and conclusions in a concise and accessible manner.

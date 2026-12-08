@@ -4,6 +4,7 @@ aliases:
   - PLS
 ---
 
+
 The [[High Efficiency Yeast Transformation Protocol|standard transformation protocol]] use a transformation solution
 with this composition:
 
@@ -20,7 +21,6 @@ Reagents:
 We make a similar solution we call PLS (PEG-LiAc-ssDNA) using 4 M LiAc instead of 1M.
 This means we can add more DNA if needed. This solution specifies one more µL of ss-carrier (51 instead of 50).
 This was done to make the volume added to each transformation an even 300 µL.
-
 #### PLS (PEG-LiAc-ssDNA)
 
 | Component                  | Volume (µL) |

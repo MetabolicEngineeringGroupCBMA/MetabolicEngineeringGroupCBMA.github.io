@@ -2,8 +2,8 @@
 publish: true
 ---
 
-The IUPAC Extended Genetic Alphabet is a universal nomenclature system that uses single-letter codes to represent degenerate or ambiguous nucleotide bases in DNA and RNA sequences. It expands the standard 4-letter DNA alphabet (A, C, G, T) into a 15-letter alphabet to account for every possible combination of matching nucleotides. This system is used in for designing degenerate PCR primers, defining transcription factor binding motifs, and mapping single nucleotide polymorphisms (SNPs).
 
+The IUPAC Extended Genetic Alphabet is a universal nomenclature system that uses single-letter codes to represent degenerate or ambiguous nucleotide bases in DNA and RNA sequences. It expands the standard 4-letter DNA alphabet (A, C, G, T) into a 15-letter alphabet to account for every possible combination of matching nucleotides. This system is used in for designing degenerate PCR primers, defining transcription factor binding motifs, and mapping single nucleotide polymorphisms (SNPs).
 ## Standard and Ambiguous IUPAC DNA Codes
 
 | IUPAC Code | Represented Base(s) | Base Name / Meaning | Mnemonic / Category |
@@ -25,8 +25,7 @@ The IUPAC Extended Genetic Alphabet is a universal nomenclature system that uses
 | N | A or C or G or T | aNy base | Completely unknown |
 
 ## Complementary Base Pairing for Degenerate Codes
-
-When determining the reverse complement of an ambiguous sequence, each degenerate symbol pairs with a unique counterpart based on its underlying components: \[6]
+When determining the reverse complement of an ambiguous sequence, each degenerate symbol pairs with a unique counterpart based on its underlying components: [6] 
 
 - R pairs with Y (and vice versa)
 - S pairs with S
@@ -37,7 +36,6 @@ When determining the reverse complement of an ambiguous sequence, each degenerat
 - N pairs with N
 
 ## Modified Bases (Biopython Extension)
-
 In specific bioinformatics environments like [Biopython's IUPAC module](https://biopython.org/docs/1.76/api/Bio.Alphabet.IUPAC.html#Bio.Alphabet.IUPAC.ExtendedIUPACDNA), the concept of an "Extended IUPAC DNA" alphabet is sometimes utilized to include specialized or modified nucleosides alongside standard ambiguity mappings. For example, the character B is repurposed to denote 5-bromouridine rather than its traditional "not A" meaning.
 
 The IUPAC amino acid codes are:

@@ -2,14 +2,13 @@
 publish: true
 ---
 
-### Plasmid rescue to _E. coli_ (II)
 
-- Prepare crude yeast DNA from cells with glass beads and an _E. coli_ plasmid miniprep kif
-- Transform _E. coli_ with crude yeast DNA
+### Plasmid rescue to *E. coli* (II)
+
+- Prepare crude yeast DNA from cells with glass beads and an *E. coli* plasmid miniprep kif
+- Transform *E. coli* with crude yeast DNA
 - Plate E. coli on Petri dishes with solid LB-amp medium from LAB7
-
-#### Plasmid preparation from _S. cerevisiae_, one per group
-
+#### Plasmid preparation from *S. cerevisiae*, one per group
 1. (Scrape some yeast cells off a plate)
 2. (Add 1 mL water in a 2 mL Eppendorf tube)
 3. (Wash cells a and add glass beads)
@@ -22,7 +21,6 @@ publish: true
 10. Elute in a small volume 50 µL or 30 µL for higher concentration.
 
 #### E. coli transformations, one per group
-
 1. Add the 10 µL of the plasmid DNA to the tube with competent cells, flick the tube a few times to mix. Do **NOT** vortex the cells at this point.
 2. Incubate for up to 30 min on ice.
 3. Heat shock in water bath at 42°C during **EXACTLY** 45s.

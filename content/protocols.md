@@ -2,16 +2,16 @@
 publish: true
 ---
 
-### Cultivating the yeast _Saccharomyces cerevisiae_ for any purpose
+
+### Cultivating the yeast *Saccharomyces cerevisiae* for any purpose
 
 - [[Standard protocol for preparing yeast cells|Standard protocol for preparing yeast cells for any purpose]]
 - [[microscope]]
-
 ### Gel electrophoresis
 
 - [[Agarose electrophoresis]]
 
-### Plasmid DNA from _E. coli_
+### Plasmid DNA from *E. coli*
 
 - [[boiling miniprep|Boiling miniprep]]
 - [[alkaline lysis plasmid mini prep|CAVAN low cost plasmid miniprep protocol without kit (snik protokollet)]]
@@ -22,7 +22,6 @@ publish: true
 ### DNA
 
 - [[DNA]]
-
 ### PCR
 
 - [[primers]]
@@ -45,13 +44,13 @@ Test the protocol with a positive and negative control if you can.
 
 ### Transformation
 
-#### _E. coli_
+#### *E. coli*
 
 - [[Calcium Competent Cells]]
 - [[SEM (Inoue) competent cells]]
 - [[Transforming Frozen Competent E. coli]]
 
-#### _S. cerevisiae_
+#### *S. cerevisiae*
 
 - [[High Efficiency Yeast Transformation Protocol]]
 - [[trafo prepare frozen competent yeast]]
@@ -73,13 +72,13 @@ Test the protocol with a positive and negative control if you can.
 - [[Taq purification|Taq DNA polymerase purification from E. coli]]
 - [[Yeast cell fixation with formaldehyde]]
 
-### _E. coli_ strains
+### *E. coli* strains
 
 - [[XL1-blue]]
 - [[DH5α]]
 - [[MG7α]]
 
-### _E. coli_ media
+### *E. coli* media
 
 - [[LB]]
 - [[LBpowder]]

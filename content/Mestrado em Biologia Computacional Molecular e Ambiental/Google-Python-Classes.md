@@ -2,7 +2,9 @@
 publish: true
 ---
 
+
 <https://github.com/BjornFJohansson/google-python-exercises>
+
 
 ![[Mestrado em Biologia Computacional Molecular e Ambiental/Google-Python-Classesb53y66.png]]
 

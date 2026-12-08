@@ -5,6 +5,7 @@ aliases:
   - pPSU2
 ---
 
+
 This [[ladders|ladder]] is made from the two plasmids pPSU1 and pPSU2 linearized with a unique cutting enzyme and both plasmids digested with EcoRV.
 
 Henrici RC, Pecen TJ, Johnston JL et al. The pPSU Plasmids for Generating DNA Molecular Weight Markers. Sci Rep 2017;7:2438.

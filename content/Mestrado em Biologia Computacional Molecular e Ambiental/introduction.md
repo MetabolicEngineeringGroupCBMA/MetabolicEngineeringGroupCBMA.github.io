@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ## Fundamentos de Biologia Computacional
 
 ## What is computational biology?
@@ -100,7 +101,7 @@ Choose tools for the scientific task.
 
 ## How popular is Python (does it matter)?
 
-Visibility is useful. Suitability decides.
+Visibility is useful. Suitability decides. 
 
 Searches for language tutorials  An indicator of learning interest
 
@@ -110,7 +111,7 @@ Search-based popularity indicators Python ranked #1 in October 2026
 
 <https://www.tiobe.com/tiobe-index>
 
-Neither identifies the best language for your research.
+Neither identifies the best language for your research. 
 
 Choosing a popular language means easier acces to help and third party code.
 

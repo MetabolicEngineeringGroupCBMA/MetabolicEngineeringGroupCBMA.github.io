@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 TAE buffer is commonly prepared as a 50× stock solution for laboratory use.
 
 This stock solution can be diluted 49:1 with water to make a 1× working solution.

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ## ColE1/pMB1 replication control (RNAII vs RNAI)
 
 Both pBR322 and pUC-class plasmids use the **same basic mechanism** to replicate:
@@ -13,6 +14,7 @@ Both pBR322 and pUC-class plasmids use the **same basic mechanism** to replicate
 - Therefore, **copy number is set by the balance** between productive RNAII priming and RNAI-mediated inhibition. See figure below:
 
 ![[ori_001.png]]
+
 
 ## pBR322 origin: lower/moderate copy with stronger negative control (Rop present)
 
@@ -27,7 +29,6 @@ The pUC series (pUC18/19, etc.) were engineered for cloning convenience and **ve
 ### (A) **Deletion of rop**
 
 pUC plasmids **lack the rop gene**, removing the protein that boosts RNAI–RNAII inhibitory complex formation. That weakens negative regulation and pushes copy number upward.
-
 ### (B) **A point mutation in RNAII**
 
 The pUC high-copy is also driven by **a single point mutation in the RNAII primer region**, which alters how well RNAI can inhibit RNAII.

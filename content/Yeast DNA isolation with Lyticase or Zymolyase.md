@@ -2,10 +2,12 @@
 publish: true
 ---
 
+
+
 [modern protocol](https://www.protocols.io/view/yeast-gdna-extraction-n92ld9pwxg5b/v1)
 
 This protocol does not include glass beads, so it should yield higher molecular weight DNA fragments.
-This protocol is based on Philippsen, P., Stotz, A., & Scherf, C. (1991). DNA of Saccharomyces cerevisiae.
+This protocol is based on Philippsen, P., Stotz, A., & Scherf, C. (1991). DNA of Saccharomyces cerevisiae. 
 Methods in Enzymology, 194, 169–182.
 
 1. Grow cells in 15 mL of YPD overnight at 30 ºC (final O.D. should be greater than 3)

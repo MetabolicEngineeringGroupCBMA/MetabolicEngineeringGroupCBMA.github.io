@@ -2,17 +2,17 @@
 publish: true
 ---
 
-This document explains how to design a pair of PCR primers for a gene to be _expressed_ in _S. cerevisiae_. The example chosen is the _S.cerevisiae_ [XKS1](https://www.yeastgenome.org/locus/S000003426) gene, but the general guidelines are applicable for any gene. We assume that the DNA sequence for the open reading frame of the gene is available.
+
+This document explains how to design a pair of PCR primers for a gene to be *expressed* in *S. cerevisiae*. The example chosen is the *S.cerevisiae* [XKS1](https://www.yeastgenome.org/locus/S000003426) gene, but the general guidelines are applicable for any gene. We assume that the DNA sequence for the open reading frame of the gene is available.
 
 There are a number of important considerations, especially for heterologous genes.
-
 ## Introns
 
 Does your gene have introns?  S. cerevisiae has a limited capacity to process introns. See [A broad analysis of splicing regulation in yeast using a large library of synthetic introns](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009805) by Schirman et al. 2021. We have successfully expressed the Yarrowia lipolytica ACC1 gene containing introns [Pereira et al. 2022](https://www.sciencedirect.com/science/article/pii/S2001037022000277)
 
 ## Design primers automatically with the Primer designer tool of Pydnaweb.
 
-Go to [Pydnaweb](https://pydnaweb.streamlit.app) and click in the "Primer designer" button. Replace the default sequence with your sequence, be sure to use use proper [[Genbank|FASTA or GenBank]] format. In this example, the gene for _S. cerevisiae_ xylulokinase [XKS1/YGR194C](https://www.yeastgenome.org/locus/S000003426) is used as an example below.
+Go to [Pydnaweb](https://pydnaweb.streamlit.app) and click in the "Primer designer" button. Replace the default sequence with your sequence, be sure to use use proper [[Genbank|FASTA or GenBank]] format. In this example, the gene for *S. cerevisiae* xylulokinase [XKS1/YGR194C](https://www.yeastgenome.org/locus/S000003426) is used as an example below.
 
 ![](primer_design.png)
 
@@ -34,7 +34,7 @@ ATGTTGTGTTCAGTAATTCAG
 
 ## The N-end rule
 
-The first amino acid in the protein in _Saccharomyces cerevisiae_ is coded by the codon immediately after the start codon as the start codon is not translated. The first amino acid in the xylulokinase gene is **Leucine** which destabilizes the protein according to the N-end rule with a half-life of around 3 min. See [[amino acids|this table]] for amino acid properties including stabilization and preferred codons in _S. cerevisiae_.
+The first amino acid in the protein in *Saccharomyces cerevisiae* is coded by the codon immediately after the start codon as the start codon is not translated. The first amino acid in the xylulokinase gene is **Leucine** which destabilizes the protein according to the N-end rule with a half-life of around 3 min. See [[amino acids|this table]] for amino acid properties including stabilization and preferred codons in _S. cerevisiae_.
 
 A stabilizing amino acid such as glycine would on the other hand give a half life of >30 h.
 
@@ -70,7 +70,7 @@ TTAGATGAGAGTCTTTTCCA
 
 ## Kozak consensus sequence
 
-The nucleotides immediately upstream of the start codon ([[start codon|kozak]] consensus sequence) affects protein translation efficiency in _S. cerevisiae_. [Xu et al. 2021](https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01641-z) found that the 9 bp K528 (`tctgcaata`) was the most efficient among the sequences tested.
+The nucleotides immediately upstream of the start codon ([[start codon|kozak]] consensus sequence) affects protein translation efficiency in *S. cerevisiae*. [Xu et al. 2021](https://microbialcellfactories.biomedcentral.com/articles/10.1186/s12934-021-01641-z) found that the 9 bp K528 (`tctgcaata`) was the most efficient among the sequences tested.
 
 ```
 >f1800

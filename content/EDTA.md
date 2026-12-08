@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### EDTA (Ethylenediaminetetraacetic acid) stock solution 0.5M pH8
 
 <http://openwetware.org/wiki/EDTA#0.5_M_EDTA_stock>

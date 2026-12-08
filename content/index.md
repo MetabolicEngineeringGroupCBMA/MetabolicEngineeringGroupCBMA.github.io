@@ -3,6 +3,7 @@ publish: true
 title: mec@CBMA
 ---
 
+
 We are the ==M==etabolic ==E==ngineering group at ==C==BMA, a part of the  [Centro de Biologia Molecular e Ambiental (CBMA)](https://cbma.uminho.pt) research center. We are located in the [Department of Biology](https://goo.gl/maps/JyphLrwBYejffwTx5), [University of Minho](https://www.uminho.pt) in the old roman city of [Braga](https://en.wikipedia.org/wiki/Braga) in northern Portugal.
 
 - [[people|People & contacts]]
@@ -12,9 +13,9 @@ We are the ==M==etabolic ==E==ngineering group at ==C==BMA, a part of the  [Cent
 
 ## Our interests
 
-![life\_of\_Yeast](The_life_of_Yeast_wide.gif)
+![life_of_Yeast](The_life_of_Yeast_wide.gif)
 
-We are interested is metabolic engineering of baker's yeast [_Saccharomyces cerevisiae_](https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae)
+We are interested is metabolic engineering of baker's yeast [*Saccharomyces cerevisiae*](https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae)
 for consumption of new types of substrates and production of new biotechnologically interesting molecules. You can see this yeast growing under a microscope in the animated image above.
 
 Specifically, we work on expanding the consumption of for efficient metabolism of new types of sugars as [D-xylose](https://en.wikipedia.org/wiki/Xylose) combined with biosynthesis of [fatty acids](https://en.wikipedia.org/wiki/Fatty_acid) and derived lipids.
@@ -44,11 +45,14 @@ It relies on one library of promoters and another for terminators. Pathways are 
 
 ![[pydna_logo_resized.png]]
 
+
 [pydna](https://github.com/pydna-group/pydna#-pydna) is a python package that facilitate "programming with DNA" or expressing cloning strategies as a computer program. This can be used for automating cloning in a high throughput environment. It can also be used to produce a automatically verifiable, complete description of virtually any deterministic genetic design procedure.
 
 This can be powerful for high quality documentation in combination with `Jupyter` notebooks to provide both code and a readable document. See our Anaconda Maker Series [blog post](https://www.anaconda.com/blog/why-is-so-much-cloning-documentation-wrong).
 
-![pydna](files/MetabolicEngineeringGroupCBMA GitHub Org/pydna-examples/notebooks/strawberry_aat/saat_cloning_animation.gif)
+
+
+![pydna](<files/MetabolicEngineeringGroupCBMA GitHub Org/pydna-examples/notebooks/strawberry_aat/saat_cloning_animation.gif>)
 
 ### Funding
 
@@ -59,5 +63,6 @@ We are grateful for funding from Fundação para a Ciência e Tecnologia ([FCT](
 - MycoFat: PTDC/AAC-AMB/120940/2010
 
 and from the [Swedish Fulbright Commission](https://www.fulbright.se).
+
 
 CBMA was supported by the strategic program UIDB/04050/2020 funded by national funds through the FCT I.P.

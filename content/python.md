@@ -7,6 +7,7 @@ aliases:
   - spyder
 ---
 
+
 ```toml
 [project]
 name = "pcr-primer-screen"
@@ -33,12 +34,9 @@ package = false
 ![[python-20241018071726803.png|1302x303]]
 
 # default config folders for ipython and jupyter
-
-home/bjorn/.ipython/profile\_default
-home/bjorn/.jupyter
-
+ home/bjorn/.ipython/profile_default
+ home/bjorn/.jupyter
 # how to make a jupyter notebook from a .py script
-
 open .py file as "Notebook" from jupyterlab
 pair with notebook
 save
@@ -65,7 +63,7 @@ jupytext --sync notebook.ipynb                  # Update all paired representati
 jupyter labextension install @ijmbarr/jupyterlab_spellchecker # https://github.com/ijmbarr/jupyterlab_spellchecker
 ```
 
-To force an update, append: ?flush\_cache=true to the viewer URL.
+To force an update, append: ?flush_cache=true to the viewer URL.
 
 Jupyter uses <http://requirejs.org/> so it is possible to load javascript components into the notebook
 <http://blog.thedataincubator.com/2015/08/embedding-d3-in-an-ipython-notebook>
@@ -81,10 +79,9 @@ We follow the React documentation and “React & Redux in TypeScript - Static Ty
 TeselaGen/openVectorEditor         <https://teselagen.github.io/openVectorEditor>
 ElianeBriand/plasmid-sketcher
 vixis/angularplasmid
-
 ## uv
 
-Installed:
+Installed: 
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
@@ -103,10 +100,10 @@ uv python install 3.14
 uv python install --upgrade 3.14
 uv python install --upgrade 3.14
 
-
-uv tool install spyder
+uv tool list
+uv tool install --with spyder-terminal spyder
 uv tool install jupyterlab
-which spyder
+uv tool upgrade --all
 
 uv sync --all-groups
 uv sync --all-groups --all-extras

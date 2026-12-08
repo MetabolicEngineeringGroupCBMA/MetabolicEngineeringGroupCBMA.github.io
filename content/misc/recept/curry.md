@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # Jaitinder's chickpea curry
 
 ![[misc/recept/curry.png|600x750]]

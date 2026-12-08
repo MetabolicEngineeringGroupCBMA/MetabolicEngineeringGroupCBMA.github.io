@@ -2,7 +2,8 @@
 publish: true
 ---
 
-# Creamy Daim Ice Cream 🇬🇧
+
+# Creamy Daim Ice Cream 🇬🇧 
 
 A creamy ice cream with pieces of Daim, made without an ice cream maker.
 
@@ -12,7 +13,6 @@ A creamy ice cream with pieces of Daim, made without an ice cream maker.
 - **Yield:** 1 large batch
 - **Freezing time:** 6–8 hours, preferably overnight
 - **Source:** [Köket.se – Creamy Daim Ice Cream](https://www.koket.se/kramig-daimglass)
-
 ### Ingredients
 
 - 500 ml whipping cream

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # Extraction of Yeast Chromosomal DNA with Ethanol Precipitation
 
 ## Overview
@@ -13,8 +14,7 @@ This protocol is similar to [[Extraction of chromosomal DNA with PCA (phenol:chl
 
 ## Reference
 
-Hoffman, Charles S. 2001. “Preparation of Yeast DNA.” In _Current Protocols in Molecular Biology_. John Wiley & Sons, Inc. ([[Preparation_of_yeast_DNA.pdf|pdf]])
-
+Hoffman, Charles S. 2001. “Preparation of Yeast DNA.” In *Current Protocols in Molecular Biology*. John Wiley & Sons, Inc. ([[Preparation_of_yeast_DNA.pdf|pdf]])
 ## Applications
 
 The DNA preparation described in the original protocol can be scaled up to prepare chromosomal DNA for:
@@ -35,19 +35,13 @@ Although the DNA is subject to shearing during the procedure, the resulting DNA 
 ### Reagents
 
 - TE buffer
-
 - Breaking Buffer
-
 - Phenol:chloroform
 
 - DNase-free RNase A: 1 mg/mL solution, or 20 mg/mL solution
-
 - 4 M ammonium acetate, or 10 M ammonium acetate
-
 - 99–100% ethanol
-
 - Sterile water
-
 - Glass beads, approximately 0.3 g per sample
 
 ### Equipment
@@ -80,7 +74,7 @@ Although the DNA is subject to shearing during the procedure, the resulting DNA 
 
 6. Pour off the supernatant.
 
-   > \[!note]
+   > [!note]
    > This water-washing step removes any remaining culture medium.
 
 7. Disrupt the pellet by vortexing briefly.
@@ -97,10 +91,10 @@ Although the DNA is subject to shearing during the procedure, the resulting DNA 
 
 4. Vortex at maximum speed for **3 minutes**.
 
-   > \[!important] Phenol:chloroform phase
+   > [!important] Phenol:chloroform phase
    > The phenol:chloroform is the **lower phase** in the stock container. The upper phase is the aqueous buffer.
 
-   > \[!note] Optimising cell breakage
+   > [!note] Optimising cell breakage
    > The amount of vortexing required may vary depending on the vortex mixer.
    >
    > Determine by microscopic examination the minimum vortexing time required to break approximately **80–90% of the cells**.

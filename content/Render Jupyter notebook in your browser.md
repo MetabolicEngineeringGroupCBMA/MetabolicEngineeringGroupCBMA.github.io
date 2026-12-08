@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Sometimes the rendering of Jupyter notebooks on GitHub does not work and you get something like this:
 
 ![](norender.png)

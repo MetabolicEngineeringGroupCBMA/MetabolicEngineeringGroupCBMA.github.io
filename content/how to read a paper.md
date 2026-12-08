@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### Markdown
 
 [How to read a scientific paper quickly & efficiently](https://medium.com/@drewdennis/how-to-read-scientific-papers-quickly-efficiently-e7030c4018fa)

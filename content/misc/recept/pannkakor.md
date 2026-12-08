@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 För fyra personer behöver du
 
 2½ dl vetemjöl  (2 cups)     halv sats 1 cup
@@ -33,8 +34,9 @@ reagera på att hällas i pannan. Och missa inte våra övriga tips - tips för 
 som lagar pannkakor!
 
 Källa: <http://www.pannkakor.se/pannkaksrecep>
-Vår Kokbok 1978 12 upplagan
+        Vår Kokbok 1978 12 upplagan
 
 [Amerikanska](<file:/home/bjorn/myvault/files/Amerikanska pannkakor - bästa receptet _ Aftonbladet.pdf>)
+
 
 Link: <https://www.books-n-cooks.com/homemade-pancakes-with-mix/?utm_campaign=shareaholic&utm_medium=email_this&utm_source=email>

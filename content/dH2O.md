@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### dH2O ( deionized water )
 
 This is second purest water available in the Department.
@@ -13,5 +14,6 @@ We use this water for:
 - Microbial growth media
 
 For some applications double deionized water [[ddH2O]] may be necessary.
+
 
 998.2 g/L at 20°C

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ![[pTAx/EGB24-20240311180844739.png]]
 
 1. Watch this [YouTube](https://youtu.be/_aAQofQHnss) video (2 min) describing the technique.

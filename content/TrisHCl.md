@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 ### Tris-HCl
 
 This buffer is commonly used for DNA (pH 8) or RNA (pH 7.5).

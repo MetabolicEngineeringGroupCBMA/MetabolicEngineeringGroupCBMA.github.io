@@ -3,6 +3,7 @@ publish: true
 title: Moussaka
 ---
 
+
 # Moussaka
 
 ![[misc/recept/Moussakaz24g4b.png|373x242]]
@@ -50,9 +51,10 @@ Adapted from [Greek moussaka by Tom at Pinch of Mint](https://www.pinchofmint.co
 4. Mix 8 tbsp béchamel into meat. Layer potatoes → half the aubergine → meat → remaining aubergine → béchamel → extra Parmesan.
 5. Bake at **180 °C fan**, **45–50 minutes**, until golden. Rest **45 minutes** before portioning.
 
-- Remove bay leaves before assembling.
+
+- Remove bay leaves before assembling. 
 - Take the béchamel off the heat before stirring in the yolks.
-- Use two dishes for 6 portions eachif possible.
-- Bake the vegetables in batches if needed to avoid overlapping slices.
-- Reduce the oven to 180 °C fan before baking the assembled moussaka.
+- Use two dishes for 6 portions eachif possible. 
+- Bake the vegetables in batches if needed to avoid overlapping slices. 
+- Reduce the oven to 180 °C fan before baking the assembled moussaka. 
 - Check for a golden top and a hot centre.

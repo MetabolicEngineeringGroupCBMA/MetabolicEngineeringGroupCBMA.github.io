@@ -2,7 +2,9 @@
 publish: true
 ---
 
+
 ![[digital-disruptor-genie_1_2.png]]
+
 
 [manual](digitaldisruptor-manual.pdf)
 

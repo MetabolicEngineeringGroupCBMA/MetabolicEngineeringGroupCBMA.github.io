@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 I have one of these:
 
 ![[misc/How_to_fix_broken_springs_on_IKEA_Ektorp_sofa_1.png]]

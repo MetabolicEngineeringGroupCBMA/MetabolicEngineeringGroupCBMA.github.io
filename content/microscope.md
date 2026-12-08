@@ -2,7 +2,9 @@
 publish: true
 ---
 
+
 ![[microscope.png|256x256]]
+
 
 ![[microscope-20240704173110452.png]]
 

@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # YPD or YEDP (Yeast Extract Peptone Dextrose) medium
 
 - 20 g/L peptone or tryptone
@@ -28,10 +29,9 @@ This medium can also be prepared in dry form and then mixed with water and heate
 Pour the plates after the medium has cooled down.
 
 Reuse the plastic bag that the plates came from to store the plates.
-
 # Antibiotics
 
-Add antibiotics after cooling down the media bottle to ~50°C (cold enough to touch).
+Add antibiotics after cooling down the media bottle to \~50°C (cold enough to touch).
 
 # Fatty acid supplementation
 
@@ -63,7 +63,6 @@ Like YPD but 2% ethanol instead of glucose. Prepare YPD without glucose, add 20 
 - 2% EtOH
 - 2% peptone
 - 1% yeast extrac
-
 # YPA
 
 - 2% potassium acetate (KAc)

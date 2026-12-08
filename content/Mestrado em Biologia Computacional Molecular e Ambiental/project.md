@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 The levels of reproducibility:
 
 🔬 The Experimental Scale (From Easiest to Hardest)
@@ -30,16 +31,16 @@ The levels of reproducibility:
 
 ---
 
-Where to get packages? Depends on
+Where to get packages? Depends on 
 
 - Conda packages:
-  - conda-forge <https://conda-forge.org/packages>
-  - Bioconda <https://bioconda.github.io/conda-package_index.html>
+    - conda-forge <https://conda-forge.org/packages>
+    - Bioconda <https://bioconda.github.io/conda-package_index.html>
 - Pypi <https://pypi.org>
-  - Python wheels (.whl) = pre-built binary distribution
-  - Source Distributions / sdists (.tar.gz) = archive containing the raw source code along with metadata (`PKG-INFO`).
+    - Python wheels (.whl) = pre-built binary distribution
+    - Source Distributions / sdists (.tar.gz) = archive containing the raw source code along with metadata (`PKG-INFO`).
 
-Conda can install R and almost any other language.
+Conda can install R and almost any other language.  
 
 ---
 

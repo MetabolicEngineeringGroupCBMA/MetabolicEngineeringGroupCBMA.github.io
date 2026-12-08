@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Preparation of 10 ml of 10 mg/ml (1% w/v) ethidium bromide solution in water.
 
 1. Weigh 100 mg ethidium bromide in a 15-ml Falcon tube.

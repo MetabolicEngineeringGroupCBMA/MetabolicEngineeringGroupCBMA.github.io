@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 Protocols and other information mostly of interest to our research group.
 
 ### Basics
@@ -39,8 +40,7 @@ Protocols and other information mostly of interest to our research group.
 - Making [[LB]] medium.
 - Making [[YPD]] medium.
 - Making defined [[SD|SC]] or [[SD]] medium .
-- All  ==🟠\[\[protocols]]==
-
+- All  ==🟠[[protocols]]==
 ### The Yeast Pathway Kit
 
 - [[The Yeast Pathway Kit]]

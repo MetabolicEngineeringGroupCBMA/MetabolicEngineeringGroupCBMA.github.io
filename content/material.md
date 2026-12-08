@@ -2,13 +2,14 @@
 publish: true
 ---
 
+
 # LAB1
 
 - 1 placa de LB-amp inoculada com _E. coli_ pBR322 (µ831)
 - 1 placa de LB-amp inoculada com _E. coli_ pYPKpw (µ463)
 - 1 placa de LB-amp inoculada com _E. coli_ YEplac195 (µ666)
 - 1 placa de LB-amp inoculada com _E. coli_ YEplac112 (µ661)
-- 4 tubos Falcon 50 mL com ~5-10 mL LB com amp liquido.
+- 4 tubos Falcon 50 mL com \~5-10 mL LB com amp liquido.
 - Pipetas P200, P20.
 - Pontas amarelas, azuis estéreis, **NOVOS**.
 - Eppendorfs 1.5 mL **NOVOS**.
@@ -16,10 +17,10 @@ publish: true
 - 4 caixas de esferovite para gelo.
 - 5 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P1 (marcados "**P1**").
 - 5 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P2 (marcados "**P2**")
-- 5 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P3 (marcados "\*\*P3")
-- 4 tubos Falcon 50 mL com ~20 mL etanol seco 99% (qualidade **pura** para DNA, marcados **EtOH 99%**)
-- 4 tubos Falcon 50 mL com ~20 mL etanol 70% (qualidade **pura** para DNA, marcados **EtOH 70%**)
-- 4 tubos Falcon 50 mL com ~20 mL Agua ultrapura estéril (4 tubos no total, marcados **ddH2O**)
+- 5 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P3 (marcados "**P3")
+- 4 tubos Falcon 50 mL com \~20 mL etanol seco 99% (qualidade **pura** para DNA, marcados **EtOH 99%**)
+- 4 tubos Falcon 50 mL com \~20 mL etanol 70% (qualidade **pura** para DNA, marcados **EtOH 70%**)
+- 4 tubos Falcon 50 mL com \~20 mL Agua ultrapura estéril (4 tubos no total, marcados **ddH2O**)
 - 4 tubos Eppendorf com 1 mL tampão 1x TE  (4 tubos no total, marcados **1xTE**)
 - Suportes para Tubos Eppendorf.
 - Microcentrifuga para tubos Eppendorf.
@@ -31,33 +32,27 @@ Não é necessário preparar P1, P2 ou P3 de novo. Temos no LGM.
 Dez novos tubos Eppendorf com 95 µL de água ultrapura estéril, marcados com:
 
 - 977
-
 - 978
-
 - 983
-
 - 984
-
 - 987
-
 - 1113
-
 - 1195
-
 - 1196
-
 - 1347
-
 - 1804
 
 - 1.66 x colored PCR mastermix: 🟢
 
-20 students \* 25 µL [[2x PCR mastermix]] \* 1.2 =  600 µL
-20 \* 8 µL 6x [[6x DNA loading buffer]]  \* 1.2 = 192µL
-20 \* 33 \* 1.2 = 792 µL (33 µL for each 50 µL PCR reaction)
+20 students * 25 µL [[2x PCR mastermix]] * 1.2 =  600 µL
+20 * 8 µL 6x [[6x DNA loading buffer]]  * 1.2 = 192µL
+20 * 33 * 1.2 = 792 µL (33 µL for each 50 µL PCR reaction)
 
-- 6x [[6x DNA loading buffer]] 🟢
-- DNA ladder🟢
+
+
+
+ - 6x [[6x DNA loading buffer]] 🟢
+ - DNA ladder🟢
 - 1 tina de eletroforese (Bachman, LGM) 🟢
 - Fonte de eletricidade 🟢
 - 4 placas Petri quadrados🟢
@@ -99,35 +94,33 @@ Dez novos tubos Eppendorf com 95 µL de água ultrapura estéril, marcados com:
 - 1 proveta 1L (plastico)
 - 1 copo 2L (plastico)
 
+
 # LAB4
 
 - banho maria 42°C
-
 - 4 barcos para tubos eppendorf
-
 - Schott com 1/2 L agua ultrapura autoclavado
-
 - (1 saco com tubos FALCON 50 mL novos, estéreis)
-
 - PLS 300 µL x 20= 6 mL 🟢 LGM
-
-- 1 tubo FALCON com ~10-20 mL de esferas de vidro (~5 mm) estéreis.
-
-- YPD medium ~30 mL 🟢
-
+- 1 tubo FALCON com \~10-20 mL de esferas de vidro (\~5 mm) estéreis.
+- YPD medium \~30 mL 🟢
 - Tubos Eppendorf **novos**
-
 - Pontas azuis, amarelas estéreis
 
 - suportes para tubos eppendorf
-
 - suportes para tubos FALCON 50 mL
-
 - microcentrífuga
-
 - Pipetas P1000, P200, P20
-
 - 4 caixas de esferovite
+
+
+
+
+
+
+
+
+
 
 #### Preparation of an agarose gel (one for all groups)
 
@@ -141,8 +134,8 @@ Dez novos tubos Eppendorf com 95 µL de água ultrapura estéril, marcados com:
 6. Check so that the gel appears like water with no suspended particles.
 7. Wait for the gel to cool down.
 8. Pour the gel in the gel tray indicated by the teacher.
-
 #### Make solid medium for transformation on LAB4 (one per group)
+
 
 Each group should make 300 mL solid [[SD]] medium in a 500 mL [[glassware|Schott]] flask.
 
@@ -157,45 +150,33 @@ Each group should make 300 mL solid [[SD]] medium in a 500 mL [[glassware|Schott
 
 - 20 placas de Petri vazios (1 pacote)
 
+
 ## LAB5
 
 Sterile toothpicks.
 
 ## LAB6
 
-1. 20 \* 10 = 200 µL 2xmastermix
-2. 20 \* 3 µL = 60 µL 6xLB
-3. 20 \* 1 µL = 20 µL 1222 (10 µM)
-4. 20 \* 1 µL = 20 µL 1779 (10 µM)
+1. 20 * 10 = 200 µL 2xmastermix
+2. 20 * 3 µL = 60 µL 6xLB
+3. 20 * 1 µL = 20 µL 1222 (10 µM)
+4. 20 * 1 µL = 20 µL 1779 (10 µM)
 
 - 4 mL 20 mM NaOH  in four Eppendorf tubes
-
 - 95°C heat block or water boiler.
-
-- 4~5 mL [[TE]] buffer
-
+- 4\~5 mL [[TE]] buffer
 - PCR tubes
-
 - Eppendorf tubes (New)
-
 - blue, yellow tips
 
-- Agarose gel ~20 wells
-
+- Agarose gel \~20 wells
 - 6x DNA loading buffer
-
 - Tryptone or Peptone
-
 - Yeast extrac
-
 - NaCl
-
 - Agar
-
 - Eppendorf tubes 2 mL (New)
-
 - blue, yellow tips
-
 - 4x  Schott bottles (500 mL) w lid
 
 ## LAB7
@@ -218,14 +199,15 @@ Sterile toothpicks.
 - 4 caixas de esferovite para gelo 🟢
 - 4 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P1 (marcados "**P1**") 🟢
 - 4 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P2 (marcados "**P2**") 🟢
-- 4 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P3 (marcados "\*\*P3") 🟢
-- 4 tubos Falcon 50 mL com ~20 mL etanol seco 99% (qualidade **pura** para DNA, marcados **EtOH 99%**) 🟢
-- 4 tubos Falcon 50 mL com ~20 mL etanol 70% (qualidade **pura** para DNA, marcados **EtOH 70%**) 🟢
-- 4 tubos Falcon 50 mL com ~20 mL Agua ultrapura estéril (4 tubos no total, marcados **ddH2O**) 🟢
+- 4 tubos Eppendorf 2 mL com 1.8-2.0 mL tampão P3 (marcados "**P3") 🟢
+- 4 tubos Falcon 50 mL com \~20 mL etanol seco 99% (qualidade **pura** para DNA, marcados **EtOH 99%**) 🟢
+- 4 tubos Falcon 50 mL com \~20 mL etanol 70% (qualidade **pura** para DNA, marcados **EtOH 70%**) 🟢
+- 4 tubos Falcon 50 mL com \~20 mL Agua ultrapura estéril (4 tubos no total, marcados **ddH2O**) 🟢
 - 4 tubos Eppendorf com 1 mL tampão 1x TE  (4 tubos no total, marcados **1xTE**) 🟢
 - Suportes para Tubos Eppendorf (4 grupos)
 - Microcentrifuga para tubos Eppendorf
 - banho maria 42°C
 - 30–40 mL de meio LB líquido num tubo FALCON de 50 mL
+
 
 ## LAB9

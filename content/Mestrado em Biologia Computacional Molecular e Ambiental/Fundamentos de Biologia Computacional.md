@@ -2,10 +2,9 @@
 publish: true
 ---
 
+
 ![[Mestrado em Biologia Computacional Molecular e Ambiental/images/Mestrado em Biologia Computacional Molecular e Ambiental717kok.png]]
-
-# Fundamentos de Biologia Computacional
-
+# Fundamentos de Biologia Computacional 
 **Week#1-2**
 Björn Johansson
 ![[Mestrado em Biologia Computacional Molecular e Ambiental/images/Fundamentos de Biologia Computacional1zmc14.png]]
@@ -23,24 +22,21 @@ An [[hour]] of Python
 🛠️ google python classes (I)
 [[Google-Python-Classes]]
 Homework: Change your GitHub profile picture.
-
 ### **DAY#2** 📅 2026-10-15 Thursday 📍 Ed 1 - 1.15
 
 💬  Version control with Git
 [[Git&Github]]
 🛠️ google python classes (II)
 Continue the Google-Python-Classes where you left off.
-
 ### **DAY#3** 📅 2026-10-16 Friday 📍 Ed 2 - 0.17
 
 💬 How to get a  [[DOI]] from Zenodo and similar services.
 💬 Python third party modules
-
 - biopython, pydna
 - pandas-polars
 - matplotlib-numpy-scipy
-  [[popular modules]]
-  🛠️ Coding together 👥
+[[popular modules]]
+🛠️ Coding together 👥
 
 ### **DAY#4** 📅 2026-10-21 Wednesday 📍 Ed 2 - 0.17
 
@@ -74,15 +70,18 @@ sequence alignment, BLAST, conserved motifs
 **Week#4**
 Pedro Soares
 ![[Pedro Soaresd0g7r5.png|132]]
-Phylogenetic analysis, core genome,
+Phylogenetic analysis, core genome, 
 
 # info
 
 - If you do **not** have anaconda or miniconda installed, install miniconda or [[winpython]]
 - Photo [album](https://photos.app.goo.gl/DrkBZMWrrWYNDHGG8)
 - Our [etherpad](https://etherpad.wikimedia.org/p/FDBC)
-- YouTube [channel](https://www.youtube.com/playlist?list=PLEydLBuZE_TA\&jct=mhK3cvTBF-lBGf1iSBtIzA)
+- YouTube [channel](https://www.youtube.com/playlist?list=PLEydLBuZE_TA&jct=mhK3cvTBF-lBGf1iSBtIzA)
 - [[lessons learned]]
+
+
+
 
 <!--
  1987  which git

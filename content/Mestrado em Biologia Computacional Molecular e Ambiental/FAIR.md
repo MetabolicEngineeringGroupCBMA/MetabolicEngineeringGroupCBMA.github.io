@@ -2,6 +2,7 @@
 publish: true
 ---
 
+
 # FAIR principles
 
 Imagine that you have a dataset and have written a Python script that produces a useful result. Could another student or researcher find the data, understand them, and use them in a different project? Could another researcher run the Python script on their computer? Could **you** do the same six months from now?
@@ -26,7 +27,7 @@ sequences_new.txt
 analysis_final_v3.py
 ```
 
-The spreadsheet has columns named `sample`, `value`, and `group`. There are no units, no source, and
+The spreadsheet has columns named `sample`, `value`, and `group`. There are no units, no source, and 
 no explanation of the groups.
 
 The script works on the author's computer, but it expects a file at `C:/Users/Ana/Desktop/data.xlsx`.
@@ -42,33 +43,22 @@ README!
 The [FAIR Principles](https://www.go-fair.org/fair-principles/) are a set of guidelines published in 2016 to help humans and machines find, access, combine, and reuse digital data. Standing for **Findable, Accessible, Interoperable, and Reusable**, they maximize the value and transparency of research and enterprise data.
 
 ### Findable (F)
-
 Data and metadata must be easy to locate for both people and computer systems.
-
 - **Persistent Identifiers:** Assign global, unique identifiers like DOIs.
 - **Rich Metadata:** Describe data thoroughly with clear labels.
 - **Searchable Indices:** Register or index the data in a public or domain-specific repository.
-
 ### Accessible (A)
-
 Once found, users and systems must know how to retrieve the data.
-
 - **Open Protocols:** Use standard, free, and universally implemented communication methods (like HTTP).
 - **Authentication:** Support security or authorization procedures if data must be restricted.
 - **Persistent Metadata:** Ensure metadata remains available even if the underlying data is deleted.
-
 ### Interoperable (I)
-
 Data must integrate and work smoothly with other datasets, apps, or workflows.
-
 - **Shared Languages:** Use formal, **open**, and broadly applicable languages and formats for knowledge representation.
 - **Standard Vocabularies:** Apply FAIR-compliant glossaries, ontologies, and community standards.
 - **Qualified References:** Include clear links or pointers to related datasets.
-
 ### Reusable (R)
-
 Data must have enough context and clarity so it can be reliably used in new projects.
-
 - **Clear Licenses:** Attach explicit usage and licensing terms (e.g., Creative Commons).
 - **Detailed Provenance:** Document the origin, history, and processing steps of the data.
 - **Community Standards:** Follow strict domain-specific best practices.
@@ -164,7 +154,6 @@ S02,Saccharomyces cerevisiae,37
 A CSV file is easy to read in Python, but its meaning still needs documentation. Does `temperature_C` mean growth temperature or measurement temperature?
 
 FAIR compliant formats 😊:
-
 - CSV/TSV [info](https://en.wikipedia.org/wiki/Comma-separated_values) /[info](https://en.wikipedia.org/wiki/Tab-separated_values)
 - XML [info](https://www.w3schools.com/xml/xml_whatis.asp)
 - JSON [info](https://www.json.org/json-en.html)
@@ -172,7 +161,6 @@ FAIR compliant formats 😊:
 - toml [info](https://toml.io/en/)
 
 Proprietary or closed binary formats ⛔
-
 - MS PowerPoint (.ppt/.pptx), MS Access (.mdb/.accdb)
 - Apple Pages, Numbers, Keynote
 - Adobe Illustrator (.ai), Photoshop (.psd), InDesign (.indd)
@@ -181,7 +169,6 @@ Proprietary or closed binary formats ⛔
 - Vendor-specific instrument raw files (e.g. Thermo .raw, Agilent .d, Waters .raw, Bruker .baf/.tdf, ABI .ab1 as the only copy) without a documented open conversion
 
 Formats that lose information or are hard to parse
-
 - PDF as the sole carrier of tables or data (fine for reports, poor for data reuse)
 - Data embedded in images (JPEG, PNG screenshots of tables or gels without underlying data)
 - Lossy compression of primary data (JPEG for microscopy or gel images)
@@ -189,7 +176,6 @@ Formats that lose information or are hard to parse
 - Free-text .doc/.rtf with data tables embedded
 
 Formats that are open but poorly suited
-
 - Unstructured plain-text dumps without a schema or header definition
 - CSV with undocumented delimiters, encodings, units, or merged or multi-row headers
 - Pickle (.pkl), RData/.rds, and Python/R workspace dumps: language-specific, version-fragile, and a security risk when loading
@@ -197,12 +183,10 @@ Formats that are open but poorly suited
 - SQLite/other DB dumps without exported schema and documentation (acceptable if documented, but not self-describing for most users)
 
 Compressed or container formats without documentation
-
 - Proprietary archives (.rar, .7z are open but less widely supported than .zip or .tar.gz)
 - Custom binary formats with no published specification
 
 Better open alternatives for common cases
-
 - Spreadsheets: CSV/TSV (plus a data dictionary), or ODS
 - Documents: PDF/A for archiving, plus Markdown, plain text, or ODT for the source
 - Tabular/array data: Parquet, HDF5, NetCDF, Zarr
@@ -211,7 +195,7 @@ Better open alternatives for common cases
 - Images: TIFF (uncompressed or lossless), OME-TIFF, PNG for derived figures
 - Structured metadata: JSON-LD, YAML, XML with a published schema (e.g. ISA-Tab, RO-Crate)
 
-**Rule of thumb:**
+**Rule of thumb:** 
 
 a format is FAIR-friendly if its specification is public, it is readable without licensed software, and it can carry its own metadata or be paired with a documented schema. Where a proprietary format is unavoidable (e.g. instrument raw files), deposit it alongside an open converted version.
 
