@@ -12,3 +12,11 @@ reddit [r/labrats](https://www.reddit.com/r/labrats/comments/1k7cys6/labrats_in_
 <https://youtu.be/_ngtLifA6hc?si=srgbPydw13M4g9qu>
 
 	
+- Potato sucrose agar?
+    - E. coli:
+    - S. cerevisiae
+- Pulvermos?
+- Coffee filter
+
+<https://pipettejockey.com>
+<https://chemicallyincompetent.wordpress.com>

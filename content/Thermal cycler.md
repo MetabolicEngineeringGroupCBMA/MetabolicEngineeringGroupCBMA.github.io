@@ -5,8 +5,23 @@ publish: true
 
 # Locking
 
-The locking mechanism of the Biorad T100 thermocycler is made of plastic and breaks easily. Be careful and **open and close slowly.** 
-Make sure the lid closes before engaging the lock. Do not use excessive force. **Leave the machine open** when not used to remove stress on the lock.
+The locking mechanism of the Biorad T100 thermocycler is made of plastic and breaks easily. Be careful and **open and close slowly.**
+Make sure the lid closes before engaging the lock. Do not use excessive force.
+
+<iframe
+  width="315"
+  height="560"
+  src="https://www.youtube.com/embed/Rdksj9aCr7w"
+  title="Closing the lid of the Bio-Rad T100 thermal cycler"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+
+# Leave the machine open when not in used 
+
+This removes stress on the lock and vent moisture.
 
 ![[Thermal.png]]
 
@@ -19,15 +34,28 @@ The a long temperature hold at low temperature is bad of the thermal cycler for 
 1. Moisture in the air accumulates inside and will eventually damage the machine
 2. Keeping a low temperature stresses the machine’s Peltier elements and cooling fans.
 
-
-![[Thermal cycler.png]]
-
 Remove it like this:
 
-<iframe width="700" height="394" src="https://www.youtube.com/embed/xx7AoRfU4CM?loop=1&playlist=xx7AoRfU4CM" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe
+  width="315"
+  height="560"
+  src="https://www.youtube.com/embed/H9SIMkR2ZSU"   
+  title="Closing the lid of the Bio-Rad T100 thermal cycler"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
 
 # How to program the T100 thermocycler
 
 The video below shows how to program the machine.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CHtM12NiicA?si=xK0agrfoyt4jhqLF&amp;start=237" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe
+width="560" 
+height="315" 
+src="https://www.youtube.com/embed/CHtM12NiicA?si=xK0agrfoyt4jhqLF&amp;start=237" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+</iframe>
