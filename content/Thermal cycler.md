@@ -3,10 +3,12 @@ publish: true
 ---
 
 
-# Locking
+# Opening and closing
 
-The locking mechanism of the Biorad T100 thermocycler is made of plastic and breaks easily. Be careful and **open and close slowly.**
-Make sure the lid closes before engaging the lock. Do not use excessive force.
+The locking mechanism of the Biorad T100 thermocycler is made of plastic and breaks easily. Be careful and:
+-  open and close slowly.
+-  make sure the lid closes before engaging the lock.
+- Do not use excessive force.
 
 <iframe
   width="315"
