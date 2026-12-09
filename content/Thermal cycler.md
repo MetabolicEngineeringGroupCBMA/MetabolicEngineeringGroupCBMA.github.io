@@ -7,7 +7,7 @@ publish: true
 
 The locking mechanism of the Biorad T100 thermocycler is made of plastic and breaks easily. Be careful and:
 -  open and close slowly.
--  make sure the lid closes before engaging the lock.
+-  make sure the lid closes before engaging the lock (see video below).
 - Do not use excessive force.
 
 <iframe
@@ -23,21 +23,21 @@ The locking mechanism of the Biorad T100 thermocycler is made of plastic and bre
 
 # Leave the machine open when not in used 
 
-This removes stress on the lock and vent moisture.
+This removes stress on the lock and vents moisture.
 
 ![[Thermal.png]]
 
 # Remove "Infinite hold at 12°C"
 
-The final hold step in a thermal cycler is not necessary. The PCR product is perfectly stable for the entire night. 
-In fact, amplified double-stranded DNA is very stable at room temperature for days.
+The final hold step in a thermal cycler is not necessary. The PCR product is perfectly stable for the entire night 
+in the case of over night amplifications. In fact, amplified double-stranded DNA is very stable at room temperature for days.
 
 The a long temperature hold at low temperature is bad for the thermal cycler for two reasons:
 
 1. Moisture in the air accumulates inside and will eventually damage the machine
-2. Keeping a low temperature stresses the machine’s Peltier elements and cooling fans.
+2. Keeping a low temperature stresses the machine’s [Peltier](https://en.wikipedia.org/wiki/Thermoelectric_heat_pump) elements and cooling fans.
 
-Remove it form you program like this:
+Remove it form your program like this:
 
 <iframe
   width="315"
@@ -52,7 +52,7 @@ Remove it form you program like this:
 
 # How to program the T100 thermocycler
 
-The video below shows how to program the machine.
+The video below (\~10 min ) shows how to program the machine.
 
 <iframe
 width="560" 
