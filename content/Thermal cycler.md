@@ -29,14 +29,15 @@ This removes stress on the lock and vent moisture.
 
 # Remove "Infinite hold at 12°C"
 
-The final hold step in a thermal cycler is not necessary. The PCR product is perfectly stable for the entire night. In fact, amplified double-stranded DNA is very stable at room temperature for hours to days.
+The final hold step in a thermal cycler is not necessary. The PCR product is perfectly stable for the entire night. 
+In fact, amplified double-stranded DNA is very stable at room temperature for days.
 
-The a long temperature hold at low temperature is bad of the thermal cycler for two reasons:
+The a long temperature hold at low temperature is bad for the thermal cycler for two reasons:
 
 1. Moisture in the air accumulates inside and will eventually damage the machine
 2. Keeping a low temperature stresses the machine’s Peltier elements and cooling fans.
 
-Remove it like this:
+Remove it form you program like this:
 
 <iframe
   width="315"
