@@ -56,7 +56,7 @@ For 1 L (enough for about ten preparations of about 80-100 tubes of competent ce
 - 1.67 g  CaCl2 (110.98 g/mol) **or** 2.21 g CaCl2x2H2O (110.98 g/mol)
 - 18.64 g KCl (74.5513 g/mol)
 
-1. Dissolve the salts in \~ 800 mL water a large (1000 mL) glass beaker with a magnetic stirrer.
+1. Dissolve the salts in \~ 800 mL [[ddH2O]] water in a large (1000 mL) glass beaker with a magnetic stirrer.
 2. Adjust pH to 6.7 with KOH Potassium hydroxide (56.11 g/mol) 1M solution (‎3.3 g (85%) in 50 mL ).
 3. Dissolve dry MnCl2 to have a final concentration of 55 mM. For 1 L this would mean 6.92 g MnCl2 (125.844 g/mol). MnCl2 is hygroscopic so it may stick to paper if used to weigh up the chemical. **VERY IMPORTANT** Add the MnCl<sub>2</sub> **AFTER** adjusting the pH or it will precipitate.
 
