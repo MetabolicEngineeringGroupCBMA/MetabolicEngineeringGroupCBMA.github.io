@@ -30,8 +30,8 @@ $$
 
 ### Necessary buffer volumes
 
-- TB buffer needed: 0.38 x culture volume or 76 mL for a 200 mL culture.
-- DMSO needed:  (6.1/1000) x culture volume or 1.5 mL for a 200 mL culture.
+- TB buffer needed: 0.38 x culture volume or for example 76 mL for a 200 mL culture.
+- DMSO needed:  (6.1/1000) x culture volume or for example 1.5 mL for a 200 mL culture.
 
 ### How to prepare TB buffer
 
