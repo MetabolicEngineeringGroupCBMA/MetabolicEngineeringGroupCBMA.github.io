@@ -4,7 +4,6 @@ publish: true
 
 
 Competent E. coli cells according to the SEM protocol [(Inoue et al. 1990)](https://www.ncbi.nlm.nih.gov/pubmed/2265755) also called the Inoue method. Cells prepared using this method can be used according to the [[Transforming Frozen Competent E. coli|Transforming Frozen Competent E. coli]] protocol. Some details are from this [version](https://bio-protocol.org/bio101/e143).
-
 ### How to prepare competent E. coli cells
 
 1. Streak E. coli from a freezer stock on an LB plate \~2 days before the inoculation of the medium. Be sure to streak for isolated colonies.
@@ -12,21 +11,28 @@ Competent E. coli cells according to the SEM protocol [(Inoue et al. 1990)](http
 3. Incubate the culture for 6-8 h at 37 °C with vigorous shaking (250-300 rpm).
 4. At about 18:00, use this starter culture to inoculate three 1-L flasks, each containing 200 ml of [[SOB]]. The first flask receives 10 ml of starter culture (or 1/20 of the volume), the second receives 4 ml (1/50), and the third receives 2 ml (1/100). Incubate all three flasks overnight at 18-22 °C with vigorous shaking. The target OD640 = 0.6.
 5. Cool the TB buffer on ice for several hours before use.
-6. Divide the cell culture into sterile 50 mL FALCON tubes and incubate on ice for 10 minutes to cool down.
-7. Spin down cells at 2500 x g, for example 3727 rpm in an [Eppendorf 5804R](Eppendorf_5804R.jpg)) for 10 min at +4°C. The speed using the Eppendorf can be reduced at least as low as 3000 rpm without any problems. Spinning at lower speed makes it easier to resuspend the cells gently which allegedly improves competency.
-8. Resuspend pellet in 60 ml of ice-cold TB (4 x 15 mL) and incubate on ice for 10 minutes, then spin down cells under the same conditions as above.
-9. Resuspend pellet gently in 16 ml of TB.
-10. Calculate the needed volume of DMSO for a  final concentration of 7%, like so:
+6. Divide the cell culture into sterile 50 mL FALCON tubes and incubate on ice for 10 minutes to cool it down.
+7. Cool down the centrifuge to +4°C.
+8. Spin down cells at 2500 x g, for example 3727 rpm in an [Eppendorf 5804R](Eppendorf_5804R.jpg), for 10 min at +4°C. The speed using the Eppendorf can be reduced at least as low as 3000 rpm without any problems. Spinning at lower speed makes it easier to resuspend the cells gently which allegedly improves competency.
+9. Resuspend pellet in 60 ml (30% of initial culture volume) of ice-cold TB and incubate on ice for 10 minutes, then spin down cells under the same conditions as before.
+10. Resuspend pellet gently in 16 ml of TB (8% of initial culture volume).
+11. Calculate the needed volume of DMSO for a  final concentration of 7%, like so:
 
 
 $$
 V_{\text{DMSO}} = \frac{0.07 \cdot V_{\text{cells}}}{0.93}
 $$
 
-11. Add DMSO to final concentration of 7%, 
-12. Incubate on ice for 10 minutes.
-13. Dispense the cell suspension in 0.2 - 0.5 ml aliquots and immediately flash-freeze by immersion in liquid nitrogen.
-14. Store frozen cells at -80°C
+1. Add DMSO to final concentration of 7%, resuspend very gently.
+2. Incubate on ice for 10 minutes.
+3. Dispense the cell suspension in 0.2 - 0.5 ml aliquots and immediately flash-freeze by immersion in liquid nitrogen.
+4. Store frozen cells at -80°C
+
+### Necessary buffer volumes
+
+- TB buffer needed: 0.38 x culture volume or 76 mL for a 200 mL culture.
+- DMSO needed:  (6.1/1000) x culture volume or 1.5 mL for a 200 mL culture.
+
 ### How to prepare TB buffer
 
 Needed glassware:
@@ -36,7 +42,7 @@ Needed glassware:
 - One [funnel](https://en.wikipedia.org/wiki/Funnel)
 - One large (>2 cm) magnetic stirrer
 
-Use clean glassware with no detergent residue. Clean glassware with 70% EtOH and let it dry. Glassware can also be autoclaved with some water to achieve the same result. It is best to set aside glassware for competent cell preparation that is not washed with detergent.
+Use clean glassware with **no detergent residue**. Clean glassware with 70% EtOH and let it dry. Glassware can also be autoclaved with some water to achieve the same result. It is best to set aside glassware for competent cell preparation that is not washed with detergent.
 
 1. Prepare a solution (TB w/o Mn) in the 1000 mL beaker with the following components:
 
@@ -44,7 +50,7 @@ Use clean glassware with no detergent residue. Clean glassware with 70% EtOH and
 - 15 mM CaCl2
 - 250 mM KCl
 
-For 1 L (about ten preparations of about 80-100 tubes of competent cells each) this would mean:
+For 1 L (enough for about ten preparations of about 80-100 tubes of competent cells each) this would mean:
 
 - 2.39 g  Hepes (238.3012 g/mol) **or** 3.03 g  Pipes (302.37 g/mol)
 - 1.67 g  CaCl2 (110.98 g/mol) **or** 2.21 g CaCl2x2H2O (110.98 g/mol)
