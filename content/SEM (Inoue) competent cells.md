@@ -3,17 +3,14 @@ publish: true
 ---
 
 
-Competent E. coli cells according to the SEM protocol [(Inoue et al. 1990)](https://www.ncbi.nlm.nih.gov/pubmed/2265755) (Inoue) method. Cells prepared using this method can be used according to the [[Transforming Frozen Competent E. coli|Transforming Frozen Competent E. coli]] protocol. Some details are from this [version](https://bio-protocol.org/bio101/e143).
-
-<https://benchling.com/lgm-cbma/f/lib_AfycOw2o-protocols/prt_gwi6X0tr-competent-cells-sem-method/edi>
-
+Competent E. coli cells according to the SEM protocol [(Inoue et al. 1990)](https://www.ncbi.nlm.nih.gov/pubmed/2265755) also called the Inoue method. Cells prepared using this method can be used according to the [[Transforming Frozen Competent E. coli|Transforming Frozen Competent E. coli]] protocol. Some details are from this [version](https://bio-protocol.org/bio101/e143).
 
 ### How to prepare competent E. coli cells
 
 1. Streak E. coli from a freezer stock on an LB plate \~2 days before the inoculation of the medium. Be sure to streak for isolated colonies.
-2. Pick a single bacterial colony (2-3 mm in diameter) and transfer into 25 ml of LB broth or SOB medium in a 250 ml flask.
+2. Pick a single bacterial colony (2-3 mm in diameter) and transfer into 25 ml of LB broth or [[SOB]] medium in a 250 ml flask.
 3. Incubate the culture for 6-8 h at 37 °C with vigorous shaking (250-300 rpm).
-4. At about 18:00, use this starter culture to inoculate three 1-L flasks, each containing 200 ml of [[SOB]]. The first flask receives 10 ml of starter culture (1/20), the second receives 4 ml (1/50), and the third receives 2 ml (1/100). Incubate all three flasks overnight at 18-22 °C with vigorous shaking. The target OD640 = 0.6.
+4. At about 18:00, use this starter culture to inoculate three 1-L flasks, each containing 200 ml of [[SOB]]. The first flask receives 10 ml of starter culture (or 1/20 of the volume), the second receives 4 ml (1/50), and the third receives 2 ml (1/100). Incubate all three flasks overnight at 18-22 °C with vigorous shaking. The target OD640 = 0.6.
 5. Cool the TB buffer on ice for several hours before use.
 6. Divide the cell culture into sterile 50 mL FALCON tubes and incubate on ice for 10 minutes to cool down.
 7. Spin down cells at 2500 x g, for example 3727 rpm in an [Eppendorf 5804R](Eppendorf_5804R.jpg)) for 10 min at +4°C. The speed using the Eppendorf can be reduced at least as low as 3000 rpm without any problems. Spinning at lower speed makes it easier to resuspend the cells gently which allegedly improves competency.
