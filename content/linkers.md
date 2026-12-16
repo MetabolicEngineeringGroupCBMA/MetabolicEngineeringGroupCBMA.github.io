@@ -5,40 +5,38 @@ publish: true
 
 # Linker#1
 
-`GGGGSGGGGS`
+```
+(GGGGS)2
 
 GGAGGTGGAGGTTCTGGTGGAGGTGGTTCA
+```
 
-Ref?? Rosana
+Huston, J. S., Levinson, D., Mudgett-Hunter, M., Tai, M. S., Novotný, J., Margolies, 
+M. N., Ridge, R. J., Bruccoleri, R. E., Haber, E., & Crea, R. (1988). 
+Protein engineering of antibody binding sites: Recovery of specific activity 
+in an anti-digoxin single-chain Fv analogue produced in Escherichia coli. 
+Proceedings of the National Academy of Sciences of the United States of America_, 
+_85_(16), 5879–5883. [https://doi.org/10.1073/pnas.85.16.5879](https://doi.org/10.1073/pnas.85.16.5879)
+
+
 # Linker#2
 
 <http://parts.igem.org/Protein_domains/Linker>
 
+```
 GlyGlyGlyGlyGlySer = GGT GGA GGT GGA GGA TCT
+```
 
 # Linker #3,4
 
-"Several other types of flexible linkers, including KESGSVSSEQLAQFRSLD and EGKSSGSGSESKST"
-
-EGKSSGSGSESKST    14 aa = 14 * 3 = 42 bp   <====   Good size
-ESGSVSSEQLAQFRSLD 18 aa = 18 * 3 = 54 bp
-
 ```
-Chen, Xiaoying, Jennica L. Zaro, and Wei-Chiang Shen. 2013. “Fusion Protein
-Linkers: Property, Design and Functionality.” Advanced Drug Delivery Reviews
-65 (10) (October): 1357–1369.
-```
+Linker 202       = EGKSSGSGSESKST     14 aa = 14 * 3 = 42 bp   <====   compact size
+linker in 3C2/59 = KESGSVSSEQLAQFRSLD 18 aa = 18 * 3 = 54 bp
 
-# Linker #5
-
-```
 Bird, R. E., K. D. Hardman, J. W. Jacobson, S. Johnson, B. M. Kaufman, S. M.
 Lee, T. Lee, S. H. Pope, G. S. Riordan, and M. Whitlow. 1988. “Single-Chain
 Antigen-Binding Proteins.” Science 242 (4877) (October 21): 423–426.
 ```
-
-KESGSVSSEQLAQFRSLD
-
 
 DNA sequence made:
 <https://www.bioinformatics.org/sms2/rev_trans.html>
