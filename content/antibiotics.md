@@ -17,6 +17,7 @@ Final concentrations generally recommended.
 - 250 µg/mL Hygromycin B (*S. cerevisiae*)
 - 100 μg/ml clonNAT (*S. cerevisiae*)
 - 34 µg/ml Chloramphenicol (*E. coli* for selection)
+- 7.5 µg/ml phleomycin 
 
 > [!IMPORTANT]
 > Note the difference between mg and µg. 1 mg = 1000 µg
@@ -92,16 +93,9 @@ eukaryotic organisms (i.e. Gram-positive and Gram-negative bacteria, yeast, fila
 
 The concentration was recommended by [Goldstein & McCusker 1999](https://www.ncbi.nlm.nih.gov/pubmed/10514571)  The stock solution is stored in 1 mL aliquots marked with a capital **"N"** at -20°C in the box marked **"Antibiotics"** in the -20 freezer.
 
-Werner Bioagents recommended:
+# Phleomycin (PHL)  stock solution (7.5 mg/ml = 1000 X concentrated)
 
-| Organism                 | conc (µg/mL) |
-| ------------------------ | ------------ |
-| Escherichia coli         | 50           |
-| Saccharomyces cerevisiae | 100          |
-| Ustilago maydis          | 75           |
-| Leishmania sp.           | >100         |
-| Cryptococcus neoformans  | 100          |
-| Arabidopsis thaliana     | 100          |
+tbd
 
 # Chloramphenicol stock solution (34 mg/ml = 1000 X concentrated)
 

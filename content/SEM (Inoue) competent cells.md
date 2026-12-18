@@ -69,11 +69,46 @@ Sterilize the solution by filtration through 0.45 μm filter and store at +4°C.
 
 ### Transformation Efficiency Test Protocol
 
+We have this plasmid in the freezer:
+![[SEM (Inoue) competent cells56tmcp.png]]
+ [pUC18](https://www.ncbi.nlm.nih.gov/nuccore/L08752.1) 2686 bp is commonly used to test *E. coli* competency.
+
+We want to dilute the plasmid so that transforming **5 µL** into _E. coli_ (competency: $10^7\text{ cfu}/\mu\text{g}$) yields approximately **500 cfu**.
+# pUC18 Plasmid Dilution Protocol
+
+- Stock Concentration: $45.21\text{ ng}/\mu\text{L}$      
+- Target DNA Mass (per transformation): $0.05\text{ ng}$ ($50\text{ pg}$)    
+- Target Working Concentration: $0.01\text{ ng}/\mu\text{L}$ ($10\text{ pg}/\mu\text{L}$)    
+- Total Dilution Factor: x4521  
+    
+
+## Calculations
+
+1. Required DNA mass:     
+    $$\frac{500\text{ cfu}}{10^7\text{ cfu}/\mu\text{g}} = 5 \times 10^{-5}\ \mu\text{g} = 0.05\text{ ng} = 50\text{ pg}$$
+2. Target working concentration (for 5 µL volume):    
+    $$\frac{0.05\text{ ng}}{5\ \mu\text{L}} = 0.01\text{ ng}/\mu\text{L} = 10\text{ pg}/\mu\text{L}$$
+3. Total dilution factor:    
+    $$\frac{45.21\text{ ng}/\mu\text{L}}{0.01\text{ ng}/\mu\text{L}} = 4,521\times$$
+
+### Step 1: Intermediate Stock (100× Dilution → 0.4521 ng/µL)
+
+1. Add **495 µL** of TE buffer to a clean microcentrifuge tube.
+2. Add **5 µL** of the **45.21 ng/µL** pUC18 stock
+3. Vortex briefly and spin down.
+
+### Step 2: Working Stock (45.21× Dilution → 0.01 ng/µL)
+
+1. Add **1105 µL** TE buffer to a clean microcentrifuge tube.    
+2. Add **25 µL** of the  Intermediate Stock
+3. Vortex briefly and spin down.
+
+
 1. **Preparation**
    Aliquot 200 μL of competent cells into a pre-chilled microcentrifuge tube.
 
 2. **DNA Addition**
-   Add 4 μL of pUC18 plasmid DNA (4.5 ng/μL final concentration) to the cells. Gently flick to mix.
+   - Add **5 µL** of the **Working Stock**  to your competent _E. coli_ cells to deliver **50 pg (0.05 ng)** of pUC18.
 
 3. **Incubation on Ice**
    Incubate the mixture on ice for 30 minutes.
@@ -82,10 +117,17 @@ Sterilize the solution by filtration through 0.45 μm filter and store at +4°C.
    Heat shock the cells at 42 °C for 45 seconds.
 
 5. **Recovery on Ice**
-   Immediately return the tube to ice/water slurry for 2 minutes.
+   **Immediately** return the tube to ice/water slurry for 2 minutes.
 
 6. **Outgrowth**
    Add 1 mL of LB medium to the tube. Incubate at 37 °C for 1 hour with agitation to allow recovery and expression of antibiotic resistance.
 
 7. **Plating**
    Plate 200 μL and 20 μL of the transformed cells on separate LB agar plates containing ampicillin (LB-amp).
+
+
+
+$$
+\text{Transformation Efficiency (CFU/}\mu\text{g)} = \frac{\text{Number of colonies}}{\mu\text{g of DNA}} \times \frac{\text{Total transformation volume (}\mu\text{L)}}{\text{Volume plated (}\mu\text{L)}}
+$$
+
