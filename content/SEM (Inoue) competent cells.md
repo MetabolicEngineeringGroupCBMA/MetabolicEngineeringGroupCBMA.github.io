@@ -104,25 +104,25 @@ We want to dilute the plasmid so that transforming **5 µL** into _E. coli_ (com
 3. Vortex briefly and spin down.
 
 
-1. **Preparation**
+4. **Preparation**
    Aliquot 200 μL of competent cells into a pre-chilled microcentrifuge tube.
 
-2. **DNA Addition**
+5. **DNA Addition**
    - Add **5 µL** of the **Working Stock**  to your competent _E. coli_ cells to deliver **50 pg (0.05 ng)** of pUC18.
 
-3. **Incubation on Ice**
+6. **Incubation on Ice**
    Incubate the mixture on ice for 30 minutes.
 
-4. **Heat Shock**
+7. **Heat Shock**
    Heat shock the cells at 42 °C for 45 seconds.
 
-5. **Recovery on Ice**
+8. **Recovery on Ice**
    **Immediately** return the tube to ice/water slurry for 2 minutes.
 
-6. **Outgrowth**
+9. **Outgrowth**
    Add 1 mL of LB medium to the tube. Incubate at 37 °C for 1 hour with agitation to allow recovery and expression of antibiotic resistance.
 
-7. **Plating**
+10. **Plating**
    Plate 200 μL and 20 μL of the transformed cells on separate LB agar plates containing ampicillin (LB-amp).
 
 
@@ -130,4 +130,3 @@ We want to dilute the plasmid so that transforming **5 µL** into _E. coli_ (com
 $$
 \text{Transformation Efficiency (CFU/}\mu\text{g)} = \frac{\text{Number of colonies}}{\mu\text{g of DNA}} \times \frac{\text{Total transformation volume (}\mu\text{L)}}{\text{Volume plated (}\mu\text{L)}}
 $$
-
